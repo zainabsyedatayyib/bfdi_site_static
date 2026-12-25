@@ -6,12 +6,12 @@ The site is unofficial and is not affiliated with the BFDI creators. The scope o
 
 ## Current site
 
-- [Home](src/html/index.html): Browse featured characters, search for characters or episodes, read randomized fun facts, and find the games and API.
-- [Character profiles](src/html/char-page.html): View a character profile using the `char` query parameter, for example `?char=firey`.
-- [Firey's Roulette](src/html/roulette.html): The only game identified as completed in the scope of work.
-- [Character API guide](src/html/api.html): Learn how to access the character data.
+- [Home](public/html/index.html): Browse featured characters, search for characters or episodes, read randomized fun facts, and find the games and API.
+- [Character profiles](public/html/char-page.html): View a character profile using the `char` query parameter, for example `?char=firey`.
+- [Firey's Roulette](public/html/roulette.html): The only game identified as completed in the scope of work.
+- [Character API guide](public/html/api.html): Learn how to access the character data.
 - [Character data](api/characters.json): Static JSON data for BFDI characters.
-- [Not-found page](src/html/whoopsie.html): Shown when a requested character is unavailable.
+- [Not-found page](public/html/whoopsie.html): Shown when a requested character is unavailable.
 
 ## Project scope
 

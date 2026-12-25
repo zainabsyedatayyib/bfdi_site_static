@@ -81,7 +81,7 @@ Flow charts and mind maps are really good to make before you make a program or s
 and put all possible edge cases + abstraction-implementation(?), rough sketch/design, psuedocode(?)
 afterwards, reason upon it for actually programming it.
 
-see odd one out .md
+See [ODD_ONE_OUT.md](ODD_ONE_OUT.md).
 
 1. Think in events, not a continuous game loop.
    Set up one round, then let the browser wait for clicks. A synchronous while loop that
