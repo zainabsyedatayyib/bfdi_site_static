@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="robots" content="all, notranslate">
+    <title>Character Not Found - BFDI</title>
+    <link rel="icon" href="https://preview.redd.it/what-do-you-guys-think-of-the-modernized-version-of-the-og-v0-orh6dxopfaie1.png?auto=webp&amp;s=bdbda55b1ee80bd6830214b4617cce696c63c1ef">
+    <link rel="stylesheet" href="../css/global.css">
+    <link rel="stylesheet" href="../css/index.css">
+    <link rel="stylesheet" href="../css/whoopsie.css">
+
+</head>
+<body>
+    <div class="whoopsie-container">
+        <div class="whoopsie-box">
+            <h1>Whoopsie!</h1>
+            <center><img src="../../api/img_pack/woody.png" class="sad-face" width="70px" height="90px" alt="Sad woody"></center>
+            <p><span style="font-weight: 100;letter-spacing: 0.1rem;"class="char-name" id="charName">This character</span> is not in our <a href="./api.html">BFDI data</a> yet!</p>
+            <p>But don't worry, you can still learn about them on the BFDI Wiki!</p>
+            
+            <div class="whoopsie-actions">
+                <button onclick="go2Wiki()" class="wiki-btn">Visit Fandom Wiki</button>
+                <a href="index.html">Go Back Home</a>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        const urlParams = new URLSearchParams(window.location.search);
+        const charName = urlParams.get('char') || 'unknown';
+        
+        document.getElementById('charName').textContent = charName.toUpperCase();
+        
+        function go2Wiki() {
+            window.open("https://battlefordreamisland.fandom.com/wiki/" + charName, '_blank');
+        }
+    </script>
+</body>
+</html>

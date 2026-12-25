@@ -1,0 +1,10 @@
+width: clamp(min, preferred, max): for example clamp(80px, 20vw, 170px).
+vw is 1% of the viewport width, so the image grows and shrinks continuously with the window.
+The first and last values stop it getting too small or too large.
+height: auto: the browser keeps the image's aspect ratio, so the height follows the width.
+The width and height attributes in the HTML give the browser the ratio before the image loads, which stops the layout jumping.
+Absolute positioning against the card:
+The card is position: relative, so the characters are placed relative to it.
+bottom: 100% puts an image's bottom edge on the card's top edge, so the characters stand on the roof at any size.
+Toothpaste adds a clamped offset to bottom and right, so she keeps her place relative to Fern as everything scales.
+Space above the card: .quiz-main has top padding set with clamp(5rem, 16vw, 9rem), which leaves room for the characters at every width.

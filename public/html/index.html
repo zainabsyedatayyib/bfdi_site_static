@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="robots" content="index, follow">
+    <meta name="description" content="Explore the world of Battle for Dream Island (BFDI) with character info, fun games like Firey's Roulette, and a character API. An unofficial fan-made website celebrating the BFDI animated series.">
+    <meta name="keywords" content="BFDI, Battle for Dream Island, characters, Firey, animation, web series, jacknjellify">
+    <meta name="author" content="Zainab Syeda Tayyab">
+
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="BFDI Unofficial Website - Battle for Dream Island Fan Site">
+    <meta property="og:description" content="Explore the world of Battle for Dream Island with character info, fun games, and more!">
+    <meta property="og:site_name" content="BFDI Unofficial Website">
+
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="BFDI Unofficial Website">
+    <meta name="twitter:description" content="Explore the world of Battle for Dream Island with character info, fun games, and more!">
+    
+    <title>Spoiler-Free BFDI Fan Site</title>
+    <link rel="canonical" href="https://bfdishow.netlify.app/">
+    <link rel="stylesheet" href="../css/global.css">
+    <link rel="stylesheet" href="../css/index.css">
+    <link rel="icon" href="https://preview.redd.it/what-do-you-guys-think-of-the-modernized-version-of-the-og-v0-orh6dxopfaie1.png?auto=webp&amp;s=bdbda55b1ee80bd6830214b4617cce696c63c1ef">
+</head>
+<body>
+
+    <dialog class="update-notice" id="updateNotice" aria-labelledby="updateNoticeTitle" aria-describedby="updateNoticeText">
+        <h2 id="updateNoticeTitle">The site has been updated!</h2>
+        <p id="updateNoticeText">Welcome back! Take a look around and see what's new.</p>
+        <form method="dialog">
+            <button type="submit" autofocus>Got it!</button>
+        </form>
+    </dialog>
+
+    <a href="#main-content" class="skip-link">Skip to main content</a>
+    
+    <div class="grid-container">
+
+        <div class="hero-scene">
+            <h1 class="main_text">Battle For Dream Island</h1>
+
+            <img src="../../api/img_pack/closed_moon.png" alt="BFDI moon" class="moon-img">
+
+            <picture class="land-img">
+                <source media="(min-width: 1280px)" srcset="../../api/img_pack/landL.png">
+                <source media="(min-width: 800px) and (max-width: 1279px)" srcset="../../imgs/landM.png">
+                <source media="(max-width: 799px)" srcset="../../imgs/landS.png">
+                <img src="../../imgs/landS.png" alt="A part of a BFDI Backdrop" style="width: 100%;">
+            </picture>
+
+            <div class="characters-container">
+                <img class="character-img" src="../../imgs/fireyM.png" alt="Firey">
+                <img class="character-img" src="../../api/img_pack/flowerL.png" alt="Flower">
+                <img class="character-img" src="../../api/img_pack/bookL.png" alt="Book">
+                <img class="character-img" src="../../imgs/markerL.png" alt="Marker">
+            </div>
+
+            <img src="../../api/img_pack/one.png" alt="One" class="char-one">
+            
+            <nav aria-label="Main">
+                <button class="hamburger" id="hamburgerBtn" aria-label="Toggle navigation" aria-expanded="false" aria-controls="navMenu">Menu</button>
+                <ul id="navMenu">
+                  <li><a href="#about">About</a></li>
+                  <li><a href="#characters">Characters</a></li>
+                  <li><a href="#search">Search Bar</a></li>
+                  <li><a href="#super-fun-stuff">Like, Super-Fun Stuff!</a></li>
+                  <li><a href="#credits">Credits</a></li>
+                </ul>
+            </nav>
+        </div>
+
+         <main id="main-content">
+
+         <section class="about" id="about">
+
+            <h2 class="section-heading">Learn about it!</h2>
+            
+            <div class="about-content">
+                 <div class="about-text-column">
+                     <article>
+                      Battle for Dream Island (BFDI) is an American animated web series created by twin brothers Cary and Michael Huang. A parody of the game show genre, the series consists of competitions between anthropomorphic objects, with viewers voting for a character's elimination. Episodes and related media are posted on their YouTube channel, <a href="https://youtube.com/@BFDI">jacknjellify.</a> Battle for Dream Island has influenced a genre of similar independent animated series known as object shows.
+                    <a href="https://en.wikipedia.org/wiki/Battle_for_Dream_Island" target="_blank" rel="noopener noreferrer">- Wikipedia</a>
+                    </article>
+                   <div class="button-group">
+                        
+                        <a class="button" href="https://en.wikipedia.org/wiki/Battle_for_Dream_Island" target="_blank" rel="noopener noreferrer">Read More</a>
+
+                        <a class="button see-series-link" href="https://www.youtube.com/@BFDI/playlists" target="_blank" rel="noopener noreferrer">See Series</a>
+                    </div>
+                 </div>
+
+                <div class="jnj-wrapper">
+                    <img src="../../api/img_pack/teardrop.png" alt="" class="decorative-char char-td" aria-hidden="true">
+                    <img src="../../imgs/jacknjellify.png" alt="Jacknjellify Logo" class="jnj-img">
+                </div>
+            </div>
+
+          <br><br>
+            <div class="aside-container">
+                  <img class="ruby-standing" src="../../imgs/rubyM.png" alt="Ruby">
+                <aside>
+                    <h2>Fun fact...</h2>
+                    <p id="funFactText" aria-live="polite">Loading fact...</p>
+                    <img src="https://media.tenor.com/uOc73hXoG_MAAAAj/bfb-bfdi.gif" alt="Funny Four BFDI gif">
+                </aside>
+            </div>
+         </section>
+         <section class="characters" id="characters">
+            
+            <img src="../../imgs/grassy.png" alt="" class="decorative-char char-gng" aria-hidden="true">
+            <img src="../../api/img_pack/nickel.png" alt="" class="decorative-char char-nickel" aria-hidden="true">
+
+            <h2>Yeah, who? I wanna know!</h2>
+            <div class="bento">
+              
+              <div class="box feature">
+               <a href="char-page.html?char=firey">
+                   <img src="../../imgs/fireyhehe.jpg" alt="Firey - Battle For Dream Island">
+                   <div class="bento-caption">Firey</div>
+               </a>
+              </div>
+              <div class="box">
+               <a href="char-page.html?char=pin">
+                   <img src="../../imgs/pin.png" alt="Pin - Battle For Dream Island">
+                   <div class="bento-caption">Pin</div>
+               </a>
+              </div>
+              <div class="box">
+               <a href="char-page.html?char=coiny">
+                   <img src="../../imgs/coiny.jpg" alt="Coiny - Battle For Dream Island">
+                   <div class="bento-caption">Coiny</div>
+               </a>
+              </div>
+              
+              <div class="box wide">
+               <a href="char-page.html?char=leafy">
+                   <img src="../../imgs/leafy.jpg" alt="Leafy - Battle For Dream Island">
+                   <div class="bento-caption">Leafy</div>
+               </a>
+              </div>
+              <div class="box wide">
+               <a href="char-page.html?char=icecube">
+                   <img src="../../imgs/ice_cube.png" alt="Ice Cube - Battle For Dream Island">
+                   <div class="bento-caption">Ice Cube</div>
+               </a>
+              </div>
+            </div>
+            
+         </section>
+         <section class="s_engine" id="search">
+            
+            <img src="../../api/img_pack/needle.png" alt="" class="decorative-char char-needy" aria-hidden="true">
+            <img src="../../api/img_pack/fries.png" alt="" class="decorative-char char-fries" aria-hidden="true">
+            <img src="../../api/img_pack/evilleafy.png" alt="" class="decorative-char char-evilleafy" aria-hidden="true">
+
+            <h2>Search about BFDI</h2>
+            <div class="search">
+                <form id="searchForm" action="char-page.html" method="get">
+                    <input type="text" id="searchInput" name="char" placeholder="e.g. Firey, Cracked Moon, Four" required>
+                    <button type="submit" id="searchSubmitBtn">Dig!</button>
+                </form>
+            </div>
+         </section>
+         <section class="super-fun-stuff" id="super-fun-stuff" aria-label="Like, Super-Fun Stuff Section">
+          
+          <img src="../../api/img_pack/match.png" alt="" class="decorative-char char-match" aria-hidden="true">
+          <img src="../../api/img_pack/pencil.png" alt="" class="decorative-char char-pencil" aria-hidden="true">
+          <h2>Like, Super-Fun Stuff!</h2>
+          
+          <div class="fun-stuff-grid">
+            
+              <div class="fun-stuff-item">
+                  <div class="fun-stuff-preview">
+                      <img src="../../imgs/roulette.png" 
+                           alt="Preview of Firey's Roulette game - a hand holding Firey character" 
+                           aria-describedby="roulette-desc">
+                  </div>
+                  <a href="./roulette.html" aria-label="Play Firey's Roulette game">
+                      <h3 id="roulette-desc">Firey Roulette</h3>
+                  </a>
+                  <p class="fun-stuff-description">Original idea from Cary Huang <a href="https://www.youtube.com/shorts/tY-_4fi0Nfw" target="_blank" rel="noopener noreferrer" aria-label="View original source video by Cary Huang">(see source)</a></p>
+              </div>
+              <div class="fun-stuff-item">
+                  <div class="fun-stuff-preview">
+                      <img src="../../imgs/apipreview.png" 
+                           alt="Preview of API - JSON data icon" 
+                           aria-describedby="api-desc">
+                  </div>
+                  <a href="./api.html" aria-label="Access BFDI Character API">
+                      <h3 id="api-desc">Character API</h3>
+                  </a>
+                  <p class="fun-stuff-description">Access character data via our custom API</p>
+              </div>
+              <div class="fun-stuff-item">
+                  <div class="fun-stuff-preview quiz-preview" aria-hidden="true">?</div>
+                  <a href="./quiz.html" aria-label="Play the BFDI Quiz">
+                      <h3 id="quiz-desc">BFDI Quiz</h3>
+                  </a>
+                  <p class="fun-stuff-description">How well do you know the contestants? Play solo and beat your best score!</p>
+              </div>
+          </div>
+         </section>
+         </main>
+
+         <footer>
+          
+          <img src="../../imgs/cloudy.png" alt="" class="decorative-char char-cloudy" aria-hidden="true">
+          <img src="../../api/img_pack/bomby.png" alt="" class="decorative-char char-fuse" aria-hidden="true">
+
+          <section class="credits" id="credits">
+            <h2>Credits</h2>
+            <div class="credits-content">
+                <p>The images shown in this website aren't mine. They were found from the internet, mostly from <a href="https://battlefordreamisland.fandom.com" class="credits-link" target="_blank" rel="noopener noreferrer">battlefordreamisland.fandom.com</a>, <a href="https://bfdiseries.comic.studio" class="credits-link" target="_blank" rel="noopener noreferrer">bfdiseries.comic.studio</a>, & <a href="https://pinterest.com" class="credits-link" target="_blank" rel="noopener noreferrer">Pinterest</a>.</p>
+                
+                <p>Battle for Dream Island and its characters are the property of the actual BFDI team. This is a fan-made unofficial website created for educational/portfolio/entertainment purposes. No copyright infringement intended.</p>
+                <p>Made with &lt;3 by Zainab Syeda Tayyab (<a href="https://github.com/12galaxyluver" class="credits-link" target="_blank" rel="noopener noreferrer">GitHub</a>), using Figma + Vanilla HTML, CSS, and JS.</p>
+            </div>
+          </section>
+
+          <section class="contact-form">
+            <h2>Questions or Feedback?</h2>
+            <p>
+                Have anything to say/suggest? Made something cool with the API? Want to win Dream Island? Let's talk!
+            </p>
+            
+            <form action="https://formsubmit.co/01eb7b63398a9bcb6b6b7b06ff3c5991" method="POST">
+                
+                <input type="hidden" name="_subject" value="BFDI Website Contact">
+                <input type="hidden" name="_captcha" value="false">
+                <input type="text" name="name" placeholder="Your Name" required>
+                <input type="email" name="email" placeholder="Your Email" required>
+                <textarea name="message" placeholder="Your message..." required></textarea>
+                <button type="submit">Send Message</button>
+            </form>
+          </section>
+
+         </footer>
+    </div> 
+    
+    <script src="../js/scripts.js" defer></script>
+</html>

@@ -1,0 +1,20 @@
+game plan (mutable):
+
+1. Simple add-ons, additional fun stuff (will be coded by hand, w/ tutorial if not known how)
+- A game where you find the odd one out. Can be used with Davids where Lewis is the odd
+one out, or many Cakes but 1 small Cake is the odd, or with many Fireys but 1 firey is Firey Jr,
+etc...
+- A dodging game, like the bfdi dodging clips in the actual show. some obstacle spawns randomly all over
+the place and like flappy bird you control the character to avoid it. See: https://www.youtube.com/watch?v=a51kzMmiMlQ
+2. Tweaks and tinkering like the characters.json, some of the API, and the quiz [so that it can use
+BFDI fandom wiki trivia instead]. 
+3. More tweaks, like code fixes and review and organization. 
+4. Integrating git+github
+5. Open sourcing the repo, contributions and issue flags are welcome. W/ licsense ofc. 
+6. Deploying the site on netlify, then sending the link to the Huang twins.
+
+It doesn't nessecarily have to be this order, but 3 4 and 6 should be in the last. Perhaps easier
+things are done earlier. 
+
+
+

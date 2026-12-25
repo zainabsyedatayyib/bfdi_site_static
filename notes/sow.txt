@@ -1,0 +1,48 @@
+[Unofficial] BFDI Website: Scope of Work
+Personal project.
+
+Purpose
+    Build a fan website for the independent animated series Battle For Dream Island (BFDI). The site will be fun, entertaining, and visually appealing, and will attract BFDI fans. The project will increase the developer's portfolio and will be monetized through adverts. AI will be used in development and in production.
+
+In scope
+    Features
+        Build a search for specialized BFDI characters and info. 
+        Build a custom REST API to fetch character info and images. [Deferred; revisit later]
+        Build games. "Firey roulette" is the only completed game. More may be added. (matter.js?)
+        Build a few fun quizzes to test the user's knowledge about the show. 
+        Build a tool to draw your own character, and give it AI-generated sound after the drawing is done.
+        Add playful, subtle animations and effects. 
+        Show randomized fun facts. 
+        Add a character poll! Let visitors vote for their fav character and show live results (use DB) practice 4 insertion, counting & grouping
+        Add credits to the website. 
+        Add a statement that the website is a fan site. 
+        Add an engaging "contact me" button. 
+
+    Architecture and technology
+        Build the frontend; backend and REST API work are deferred for later.
+        Use AI in development and in production. In production, AI will generate the sound for the custom character.
+        Use vanilla HTML, CSS, and JS, along with GSAP and JSON.
+        MySQL + Node.js API + SQLTools
+        
+    Design
+        Use the fonts Unique (by Rajesh Rajput) and Inter.
+        Use Helvetica as the fallback font.
+        Use a playful neobrutalism style.
+
+Deliverables
+    An unofficial, entertaining BFDI fan website with a frontend, a backend, and APIs.
+
+Prerequisites to learn or do hands-on
+    GSAP
+    MySQL + Node.js API + SQLTools
+    REST API development [deferred; revisit later]
+    AI integration in dev & production
+    AI (Claude, GPT, etc) JS APIs 
+    Query params
+    Drawing functionality in JS
+    Game physics
+    
+Timeline
+    2-3 months
+
+Show weekly progress every Thursday.

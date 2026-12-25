@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="robots" content="all, notranslate">
+    <title>BFDI Character API</title>
+    <link rel="icon" href="https://preview.redd.it/what-do-you-guys-think-of-the-modernized-version-of-the-og-v0-orh6dxopfaie1.png?auto=webp&amp;s=bdbda55b1ee80bd6830214b4617cce696c63c1ef">
+    <link rel="stylesheet" href="../css/global.css">
+    <link rel="stylesheet" href="../css/index.css">
+    <link rel="stylesheet" href="../css/api_page.css">
+
+</head>
+<body>
+    <div class="api-container">
+        
+        <img src="../../api/img_pack/tennisball.png" 
+             alt="Tennis Ball character" 
+             class="api-decorative-char api-char-tennis" 
+             aria-label="Tennis Ball character decoration"
+             title="Tennis Ball">
+
+        <img src="../../api/img_pack/basketball.png" 
+             alt="Basketball character" 
+             class="api-decorative-char api-char-basketball" 
+             aria-label="Basketball character decoration"
+             title="Basketball">
+
+        <img src="../../api/img_pack/golfball.png" 
+             alt="Golf Ball character" 
+             class="api-decorative-char api-char-golf" 
+             aria-label="Golf Ball character decoration"
+             title="Golf Ball">
+
+        <a href="index.html" class="back-link">
+            <button class="api-button">← Back Home</button>
+        </a>
+
+        <div class="api-content">
+            <div class="api-header">
+                <h1>BFDI Character API</h1>
+                <p style="font-size: 1.3rem; color: var(--border-color); max-width: 700px; margin: 0 auto;">
+                    Explore Battle for Dream Island characters and landmarks in JSON format!
+                </p>
+            </div>
+
+            <div class="api-card">
+                <h2>Overview</h2>
+                <p>
+                    Explore character names, roles, descriptions, and image references in a downloadable JSON file. Use the examples below to read the file in JavaScript or Python.
+                </p>
+                <p>
+                    The file currently contains 87 entries. No account or special access is needed.
+                </p>
+            </div>
+
+            <div class="api-card">
+                <h2>Images</h2>
+                <p>
+                    Each entry includes a relative image path. Most images are in the API's <code>img_pack</code> folder; some are stored elsewhere.
+                </p>
+                <p>The API folder is organized like this:</p>
+                <pre class="code-block"><code>api/
+├── characters.json
+└── img_pack/
+    └── gaty.webp (and other images)</code></pre>
+                <p>
+                    Images are separate from the JSON file, so downloading the JSON alone does not download the images. The paths are intended for the site's character pages and may need adjustment when used elsewhere.
+                </p>
+                <p>This page provides a download for the JSON file, but not a separate image download.</p>
+            </div>
+
+            <div class="api-card">
+                <h2>Data format</h2>
+                <p>The JSON file has a <code>things2search</code> object. Each entry is stored under a key such as <code>gaty</code>.</p>
+                <pre class="code-block"><code>{
+  "code": 200,
+  "status": "OK",
+  "things2search": {
+    "gaty": {
+      "name": "Gaty",
+      "role": "Contestant",
+      "desc": "A wooden picket gate who holds everyone to a high standard and tells them when they are wrong.",
+      "image": "../../api/img_pack/gaty.webp",
+      "allies": [],
+      "enemies": [],
+      "seasons": ["Season 4 (BFB)", "Season 5 (TPOT)"]
+    }
+  }
+}</code></pre>
+                <ul class="feature-list">
+                    <li><code>name</code>: Character's display name</li>
+                    <li><code>role</code>: Character's role or status</li>
+                    <li><code>desc</code>: Character description</li>
+                    <li><code>image</code>: A relative file path to a character image</li>
+                    <li><code>allies</code>, <code>enemies</code>, <code>seasons</code>: Arrays of values shown on the profile</li>
+                </ul>
+            </div>
+
+            <div class="api-card">
+                <h2>JavaScript with Promises</h2>
+                <p>Paste the character-data link from the button below in place of the example URL. <code>fetch</code> returns Promises that let you handle the file and its JSON content.</p>
+                <pre class="code-block"><code>const dataUrl = "PASTE THE CHARACTER-DATA LINK HERE";
+
+fetch(dataUrl)
+  .then((response) => {
+    if (!response.ok) {
+      throw new Error(`Could not load character data: ${response.status}`);
+    }
+    return response.json();
+  })
+  .then((data) => {
+    console.log(data.things2search.firey.role);
+  })
+  .catch((error) => console.error(error));</code></pre>
+            </div>
+
+            <div class="api-card">
+                <h2>JavaScript with Axios</h2>
+                <p>Use this option if your project already includes Axios.</p>
+                <pre class="code-block"><code>const dataUrl = "PASTE THE CHARACTER-DATA LINK HERE";
+
+axios.get(dataUrl)
+  .then(({ data }) => {
+    console.log(data.things2search.firey.role);
+  })
+  .catch((error) => console.error(error));</code></pre>
+            </div>
+
+            <div class="api-card">
+                <h2>Python with Requests</h2>
+                <p>Install the <code>requests</code> package in your Python environment, then use the character-data link from the button below.</p>
+                <pre class="code-block"><code>import requests
+
+data_url = "PASTE THE CHARACTER-DATA LINK HERE"
+response = requests.get(data_url, timeout=10)
+response.raise_for_status()
+data = response.json()
+
+print(data["things2search"]["firey"]["role"])</code></pre>
+            </div>
+
+            <div class="api-card">
+                <h2>📥 Get Started</h2>
+                <p>Open the character data to copy its link, or download the JSON file. Use that link in the code examples above.</p>
+                <div class="button-group">
+                    <a href="../../api/characters.json" target="_blank" class="api-button primary">
+                        View Character Data →
+                    </a>
+                    <a href="../../api/characters.json" download class="api-button">
+                        Download Character Data
+                    </a>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</body>
+</html>

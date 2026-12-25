@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="icon" href="https://preview.redd.it/what-do-you-guys-think-of-the-modernized-version-of-the-og-v0-orh6dxopfaie1.png?auto=webp&amp;s=bdbda55b1ee80bd6830214b4617cce696c63c1ef">
+    <!-- IN PROGRESS -->
+</head>
+<body>
+    <h6>Honourable mention to the person who made this video: https://www.youtube.com/watch?v=a51kzMmiMlQ</h6>
+    <section id="dodging_game">
+
+        <form id="gamemodes">
+            <legend>Choose your game mode (Note: The game will restart)</legend>
+            <fieldset>
+                <input type="radio" id="bfdi11" name="mode">
+                <label for="bfdi11">BFDI 11</label>
+
+                <input type="radio" id="bfdia12" name="mode">
+                <label for="bfdia12">BFDIA 12</label>
+
+                <input type="radio" id="bfb15" name="mode">
+                <label for="bfb15">BFB 15</label>
+
+                <input type="radio" id="tpot24" name="mode">
+                <label for="tpot24">TPOT 24</label>
+            </fieldset>
+        </form>
+
+        <marquee scrollamount="10" id="woahwoah"><h1>WOAH WOAH WOAAAH WOAH WOAH WOAH!!!</h1></marquee>
+        
+        <div id="score"></div>
+
+        <div id="game_components"> 
+
+        </div>
+
+    </section>
+    <script> 
+        // now watch https://www.youtube.com/watch?v=nmcRj-Y8E_w as u build
+        let player_img, obstacle_img, score, dropCount, speed;
+
+        const mode_selector = document.getElementById("gamemodes");
+        const score_display = document.getElementById("score");
+        let components = document.getElementById("game_components").children;
+        
+        mode_selector.addEventListener("change", (event) => {
+            if (event.target.matches("input[type='radio'][name='mode']")){
+                switch (event.target.id) {
+                    case "bfdi11":
+                        player_img = "../../imgs/balloonleafy.png";
+                        obstacle_img = "../../imgs/BFDI_11_Nail.webp";
+                        break;
+                        
+                    case "bfdia12":
+                        player_img = "https://cdn.comic.studio/images/bfdiseries/characters/fa90b285c46718e33c4823ef3346351e.png?filename=Screenshot_2024-06-24_1.32.30_PM-removebg-preview.png";
+                        obstacle_img = "https://cdn.comic.studio/images/bfdiseries/characters/4a22d6a32635baf57657bbc26cc191ef.png?filename=Bug.png";
+                        break;
+
+                    case "bfb15":
+                        player_img = "https://cdn.comic.studio/images/bfdiseries/characters/a39279b669b002fb9329d441814361f0.png?filename=Puffball_pose_13.png";
+                        obstacle_img = "https://static.vecteezy.com/system/resources/thumbnails/077/401/126/small_2x/simple-black-oval-shape-for-logos-or-decorative-elements-on-graphic-layouts-png.png";
+                        break;
+
+                    case "tpot24":
+                        player_img = "https://cdn.comic.studio/images/bfdiseries/characters/ef9c2eef827817ff86476c414e20b053.png?filename=Purple_Face_pose_57.png";
+                        obstacle_img = "https://static.vecteezy.com/system/resources/thumbnails/028/715/814/small/frame-button-paper-free-png.png";
+                        break;
+
+                    default:
+                        console.error("Some issue with the mode, its not any from bfdi 11-tpot 24.");
+                        break;
+                    
+                }
+            }
+        })
+
+        for (let i = 0; i <= 100; i++){
+            let obstacle = document.createElement("img");
+            obstacle.classList.add("obstacle");
+            obstacle.src = obstacle_img;
+            document.getElementById("game_components").append(obstacle);
+        }
+        let obstacles_array = Array.from(document.querySelectorAll(".obstacle"));
+        console.log(obstacles_array);
+        console.log(components);
+        
+        let player = document.createElement("img");
+        player.classList.add("player");
+        player.src = player_img;
+        document.getElementById("game_components").append(player);
+
+        document.addEventListener("keydown", (event) => {
+            if (event.key === "arrowUp") {
+                
+            }
+        });
+        
+        let woahtext = document.getElementById("woahwoah");
+        (() => {if (window.matchMedia('(prefers-reduced-motion: reduce)')) {
+            woahtext.replaceWith(...woahtext.childNodes);
+        }})();
+    </script>
+</body>
+</html>

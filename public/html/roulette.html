@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="robots" content="all, notranslate">
+    <title>Firey's Roulette</title>
+    <link rel="icon" href="https://preview.redd.it/what-do-you-guys-think-of-the-modernized-version-of-the-og-v0-orh6dxopfaie1.png?auto=webp&amp;s=bdbda55b1ee80bd6830214b4617cce696c63c1ef">
+    <link rel="stylesheet" href="../css/global.css">
+    <link rel="stylesheet" href="../css/index.css">
+    <link rel="stylesheet" href="../css/roulette.css">
+    
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+</head>
+<body class="roulette-page">
+
+    <header>
+        <h1 class="main_text">Firey Roulette</h1>
+    </header>
+    <main role="main">
+        <div class="stats-container" role="rowgroup">
+            <div class="stat-box">
+                <span class="stat-label">Falls</span>
+                <div class="stat-number" id="fall-count" role="contentinfo" aria-roledescription="Score count">0</div>
+            </div>
+            <div class="stat-box">
+                <span class="stat-label">Pokes</span>
+                <div class="stat-number" id="poke-count">0</div>
+            </div>
+            <div class="stat-box">
+                <span class="stat-label">Perfect</span>
+                <div class="stat-number" id="success-count">0</div>
+            </div>
+        </div>
+    </main>
+
+    <button class="roulette-btn" id="throwBtn">Throw!</button>
+
+     <div class="game-container">
+            
+            <div class="ground-hitbox" id="ground"></div>
+            
+            <div class="hand-wrapper" id="handHitbox">
+                <img src="../../imgs/hand.png" alt="An hand reaching out to the left, holding Firey (asset)" role="img" class="hand-img">
+                <img src="../../imgs/firey.png" alt="Firey (asset)" role="img" class="f_asset">
+            </div>
+        </div>
+    <h6>
+        <details>
+            <summary>
+                Credits
+            </summary>
+            Idea by  <a href="https://www.youtube.com/shorts/tY-_4fi0Nfw" target="_blank">Cary Huang</a>.<br>
+            Hand Photo by <a target="_blank" href="https://freerangestock.com/photographer/Skintone-Studio/5618">Skintone Studio</a> from <a target="_blank" href="https://freerangestock.com">Freerange Stock</a>
+        </details> 
+        <hr>
+        Go to <a href="index.html">homepage</a>. 
+    </h6>
+    <script src="../js/roulette.js"></script>
+</body>
+</html>

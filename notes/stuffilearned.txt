@@ -1,0 +1,243 @@
+A relative path in a JSON file is resolved against the page that uses it, not against the JSON.
+
+Module = a file for a specific task. A modular codebase is broken up into multiple modules.
+
+The differences between CommonJS and ES Modules:
+- CommonJS has "require()" and "module.exports = [s.th to be exported]", while ES Modules use "import [s.th] 
+from [module]" and "export default [s.th]"
+- Import-export modular functionality for CommonJS is preformed at runtime, while ES Modules' ones are 
+analyzed beforehand. This is a reason why ES Modules are used in modern
+frameworks like Vue, Svelte, and React.
+- CommonJS is synchronous while ESM is asynchronous
+- ESM is tree-shakable, or removes unused code  
+
+async operations cannot be used in try as in try/catch like:
+
+try {
+    await foo();
+    console.log("Success!");
+} catch (err) {
+  throw err;
+}
+https://www.google.com/search?q=await+try+catch+javascript&sca_esv=a4206e93fab80bb8&sxsrf=AKL5yDjX6nqbGTYGVw-qz9Bcg9_OvCI18Q%3A1797318790193&source=hp&ei=hugga8_3CI_k2roPkvHmuA0&iflsig=AHSINFcAAAAAayD2lhuDKk9YVUBLX6LTbms3evJbcYTp&oq=await+try+catch&gs_lp=Egdnd3Mtd2l6Ig9hd2FpdCB0cnkgY2F0Y2gqBggBGBYYHjIGEAAYFhgeMgYQABgWGB4yBhAAGBYYHjIGEAAYFhgeMggQABgWGB4YCjIGEAAYFhgeMgYQABgWGB4yBhAAGBYYHjIGEAAYFhgeMgYQABgWGB5IwBVQAFjUC3AAeACQAQKYAdgBoAGcD6oBBTYuNy4yuAEDyAEA-AEBmAINoALHDcICBBAuGCfCAhcQLhiABBiKBRiRAhixAxiDARjHARjRA8ICCxAAGIAEGIoFGJECwgIQEAAYgAQYigUYQxixAxiDAcICChAAGIAEGIoFGEPCAgUQABiABMICCBAAGIAEGLQHwgIFEC4YgATCAgoQABiABBgUGIcCmAMA4gMFEgExIECSBwU0LjcuMqAHkGCyBwU0LjcuMrgHxw3CBwcwLjYuNS4yyAc6gAgB&sclient=gws-wiz&mstk=AUtExfBE4YKwIwVoXq6bZvygL1d1bCVAWZ6MpPcdoJCFmaeSSMEefJAG-CUvtU2IA258DNXqdoQQaQTI793dWilN1LfWt8ZsE-Kx9WE7RJ6nNr7gT5UzPgj2w5TqCiquZKRmK0A-OwWHAnL5kuriN1YhuaQude0O1IwyemovSiOyA-09Cqpu66qyn1ZBN4pw5Ny4bzNRxaujzDCUUNSNiRVvrwye-iOub3-6jib6zEDXmVaPsXxD6tQcD2lfOgw3yC0EAn0mjalvEuYUyMAWsF72kT1rAMn-5WwGsp_v0lGRcGLuhggSs0jYsEOtXBHSXYF9YnKyFS8lxD1j1Q&csuir=1&aioh=3&aep=154&atvm=2&mtid=iugga4fFLdSl2roPvvq2wAQ&udm=50#aof=1
+
+Important for projects. Very:
+FUCKING MANAGE YOUR TIME TO MAKE PROGRESS IN A PROJ PRODUCTIVELY WITHIN SOME MONTHS!!!  
+WHAT SHOULD BE DONE THIS WEEK, THE NEXT WEEK, AND THE NEXT! MAKE A FUCKING PLAN AND STICK TO IT,
+HOLY SHIT! OR ELSE YOU'LL NOT HAVE DONE ENOUGH EVEN AFTER A LONG TIME AND DEADLINE'S NEAR!!!
+
+MySQLTools successful connection w/ TiDB Cloud Starter:
+0. Make a TiDB instance, make sure region is close to ur backend's (e.g Railway, Fly.io, Netlify Functions) for best performance, although other ways are okay. 
+1. Press "Connect" in the TiDB instance dashboard, top right
+2. Toggle "Connect with VS Code"
+3. Copy ALL the fields in the dialog: user, port, password, etc. Store the password somewhere
+safe, it only appears once in the dialog for safety.
+4. Download the CA certificate.
+5. Open SQLTools, use the TiDB driver, and put in all the values you copied except password. 
+Server address = Host and it shouldn't have https://. 
+6. SSL is enabled, Authentication Protocol is default, and "Certificate Authority (CA) Certificate File" is the relative path to the .pem cert file. 
+.pem allows the private key to be encrypted.
+7. Open settings.json and configure sqltools.Connections, should look s.th like
+"sqltools.connections": [
+  {
+    "name": "TiDB Cloud",
+    "driver": "TiDB",
+    "server": "gateway01.us-west-2.prod.aws.tidbcloud.com",
+    "port": 4000,
+    "database": "test",
+    "username": "1abc123.root",
+    "mysqlOptions": {
+      "authProtocol": "default",
+      "enableSsl": "Enabled",
+      "ssl": {
+        "ca": "/full/path/to/your/ca-cert.pem" <- In downloads, usually
+      }
+    }
+  }
+]
+8. Voila! You're done! 
+
+when using netlify functions or vite specify in its pckg json or toml file 
+where to start if ur index.html is in a folder. Configure it all in said projects' build settings 
+in the netlify dashboard or else it will keep saying 404 not found, and don't use 'path' in the toml.
+seriously config netlify dashboard build settings b4 .toml  
+
+server - a computer that provides a service to other computers (clients), e.g 
+a web server serving the components of a site (images, videos, pages, fonts, etc.) for the
+user (client) to see
+
+GET/POST = read/write
+
+If you get an error like this: couldn't find /opt/build/repo/root_dir in netlify & base 
+directory is set to root_dir then replace it w/ "/" and then deploy w/o cache. 
++ Do not overthink. If something is working keep it that way, unless there is something 
+NEEDED to be fixed. 
+
+
+JavaScript lessons from Odd One Out
+----------------------------------
+
+Flow charts and mind maps are really good to make before you make a program or system,
+and put all possible edge cases + abstraction-implementation(?), rough sketch/design, psuedocode(?)
+afterwards, reason upon it for actually programming it.
+
+see odd one out .md
+
+1. Think in events, not a continuous game loop.
+   Set up one round, then let the browser wait for clicks. A synchronous while loop that
+   waits for a future click blocks the browser instead of letting the click happen.
+   
+   Example (pseudocode):
+
+   startRound()
+   when a choice is clicked:
+       checkGuess(choice)
+
+   The browser can still respond between setup and the player's click.
+
+2. Keep state and UI in sync.
+   Lives, whether the round is active, and what the player sees are related. Decide when
+   each changes: start -> guesses -> win/loss -> cleanup -> replay. Update the displayed
+   lives when the value changes, and decide how long the result should remain visible.
+   
+   Example (pseudocode):
+
+   lives = 3
+   onWrongGuess:
+       lives = lives - 1
+       showLives(lives)
+
+   The displayed count is updated whenever the underlying game state changes.
+
+3. Guard actions and delayed work.
+   roundActive prevents extra guesses and repeated cleanup after a win or loss. A
+   setTimeout callback runs later, so check whether its result is still relevant before
+   updating the page. If a callback could run during a later round, cancel its timer or
+   identify which round it belongs to; a true/false flag alone may not be enough.
+   
+   Example (pseudocode):
+
+   onChoiceClicked(choice):
+       if not roundActive: return
+       roundActive = false
+       roundAtScheduleTime = currentRound
+       after 3 seconds:
+           if roundAtScheduleTime != currentRound: return
+           clearBoard()
+
+   The round ID stops old delayed work from changing a newer round.
+
+4. Pay attention to loop and random-number boundaries.
+   Math.random() is at least 0 and less than 1. For n items, valid indexes are 0 to n - 1:
+   Math.floor(Math.random() * n) picks one of them, and a loop using i < n creates n
+   items. i <= n creates n + 1. Make the random index and loop use the same range.
+   Also, let i = 0 initializes i; i == 0 only compares it. Prefer === for comparisons.
+   
+   Example (pseudocode):
+
+   choiceCount = 10
+   oddIndex = randomIntegerFrom(0, choiceCount - 1)
+   for i from 0 up to (but not including) choiceCount:
+       addChoice(isOdd = (i == oddIndex))
+
+   This creates exactly 10 choices and guarantees the odd index is one of them.
+
+5. Scope determines where variables can be used.
+   A let or const declared inside a block, such as a loop, is not available outside it.
+   Declare each value before using it, and put it in the smallest scope that needs it.
+   
+   Example (pseudocode):
+
+   for each choice:
+       image = makeImage(choice)
+       addToBoard(image)
+   use(image)  // Error: image only exists inside the loop
+   Create or use a value inside the block where it is declared, or declare it outside
+   the block if it is needed afterward.
+
+6. Creating an element is not the same as adding it to the page.
+   document.createElement("img") creates an element in memory. appendChild(img) inserts
+   it. img.classList can show its classes even before insertion, but
+   document.querySelector only finds elements already in the document. It can return null.
+   
+   Example (pseudocode):
+
+   image = createElement("img")
+   findOnPage("img")  // Does not find this new image yet
+   board.appendChild(image)
+   findOnPage("img")  // Can now find it
+
+   Append the element before trying to look it up in the document.
+
+7. Know whether a DOM method returns one element or a collection.
+   querySelector returns the first matching element or null. querySelectorAll returns a
+   NodeList; getElementsByClassName returns a live HTMLCollection. Neither collection is
+   a single element, so it cannot itself receive addEventListener or replaceChildren.
+   Attach a listener to each element, and call replaceChildren() on the board element
+   to remove its children. Removing the children also removes them from the page.
+   
+   Example (pseudocode):
+
+   choices = findAll(".choice")
+   for each choice in choices:
+       choice.addClickListener(checkGuess)
+   board.removeAllChildren()
+
+   Add a listener to each returned choice; clear the board itself, not the collection.
+
+8. Check the order of operations.
+   Subtract a life before checking whether it reached zero, so the third wrong guess
+   ends a three-life game. Think through repeated or fast clicks, not just one click.
+   Use the same function reference when removing a listener that was added earlier.
+   
+   Example (pseudocode):
+
+   onWrongGuess:
+       lives = lives - 1
+       if lives == 0:
+           endRound()
+   handler = checkGuess
+   when round starts: choice.addClickListener(handler)
+   when board is cleared: choice.removeClickListener(handler)
+   
+   Updating first makes the final life count detectable; keeping the handler reference
+   lets the same listener be removed later.
+
+9. Keep HTML, JavaScript, and CSS names consistent.
+   status.dataset.state = "wrong" sets data-state="wrong"; the CSS selector must use
+   the same value to style it. Likewise, a global display rule can override the browser's
+   default styling for the hidden attribute, so verify that hidden controls really hide.
+   
+   Example (pseudocode):
+
+   when wrong guess:
+       status.dataState = "wrong"
+   CSS rule: status[data-state="wrong"] uses orange background
+   CSS rule: button[hidden] uses display: none
+   
+   The JavaScript value and CSS selector must agree, and hidden buttons need an explicit
+   rule if another display style would otherwise show them.
+
+10. Test the actual behavior and edge cases.
+    Test first/last indexes, a correct guess, three wrong guesses, fast clicks, delayed
+    callbacks, and replay. Check the console for errors and inspect the DOM when an
+    element cannot be found. Test image URLs too: an image needs a direct image URL or
+    local file, not a web page describing an image.
+    
+    Example (pseudocode):
+
+    assert randomIndex(10) is always from 0 through 9
+    startRound()
+    click(correctChoice)
+    assert status says "found"
+    startRound()
+    clickWrongChoice three times
+    assert round is over and lives are 0
+    
+    Try boundary values and real interactions, then confirm the visible result matches
+    the expected behavior.
+
+Current things to revisit in the game: the <= loop creates random_amount + 1 choices
+
+https://www.w3schools.com/html/tryit.asp?filename=tryhtml_id_class 
+(difference between classes & ids)

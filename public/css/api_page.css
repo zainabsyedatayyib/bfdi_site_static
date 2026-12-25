@@ -1,0 +1,279 @@
+/* API Page Styles */
+html, body {
+    overflow-x: hidden;
+}
+
+h1, h2, h3, h4, h5, h6 {
+    font-weight: lighter;
+}
+
+.api-container {
+    min-height: 100vh;
+    background: url('../../imgs/bgbfdi.jpg') center/cover no-repeat;
+    position: relative;
+    padding: 4rem 2rem;
+    overflow: hidden;
+    width: 100%;
+}
+
+.api-container::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: rgba(255, 255, 255, 0.85);
+    z-index: 0;
+}
+
+.api-content {
+    position: relative;
+    z-index: 1;
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+.api-header {
+    text-align: center;
+    margin-bottom: 3rem;
+}
+
+.api-header h1 {
+    font-family: var(--headerfont);
+    font-size: clamp(3rem, 8vw, 6rem);
+    color: var(--border-color);
+    margin-bottom: 1rem;
+    font-weight: 300;
+    text-transform: uppercase;
+}
+
+.api-card {
+    background: white;
+    border: 2px solid var(--border-color);
+    border-radius: 8px;
+    padding: 2.5rem;
+    margin-bottom: 2rem;
+}
+
+.api-card h2 {
+    font-family: var(--headerfont);
+    font-size: 2.5rem;
+    color: var(--border-color);
+    margin-bottom: 1.5rem;
+    font-weight: 300;
+    text-transform: uppercase;
+}
+
+.api-card p {
+    font-size: 1.2rem;
+    line-height: 1.8;
+    margin-bottom: 1rem;
+    color: var(--border-color);
+}
+
+.code-block {
+    display: block;
+    background: var(--accent-yellow);
+    border: 2px solid var(--border-color);
+    border-radius: 8px;
+    padding: 1.5rem;
+    margin: 1.5rem 0;
+    font-family: 'Courier New', monospace;
+    font-size: 1rem;
+    line-height: 1.6;
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
+    box-shadow: none;
+}
+
+.code-block code {
+    background: transparent;
+    padding: 0;
+    border-radius: 0;
+    white-space: inherit;
+    font: inherit;
+}
+
+.button-group {
+    display: flex;
+    gap: 1rem;
+    flex-wrap: wrap;
+    margin-top: 2rem;
+}
+
+.api-button {
+    font-family: var(--defaultfont);
+    font-size: 1.3rem;
+    font-weight: 600;
+    padding: 1rem 2rem;
+    border: 2px solid var(--border-color);
+    border-radius: 4px;
+    background-color: var(--accent-cyan);
+    color: var(--border-color);
+    cursor: pointer;
+    transition: background-color 0.15s ease-in-out, opacity 0.15s ease-in-out;
+    box-shadow: none;
+    text-transform: uppercase;
+    text-decoration: none;
+    display: inline-block;
+}
+
+.api-button:hover {
+    background-color: var(--accent-lime);
+    transform: none;
+    box-shadow: none;
+    opacity: 0.9;
+}
+
+.api-button:active {
+    transform: none;
+    box-shadow: none;
+    opacity: 0.8;
+}
+
+.api-button.primary {
+    background-color: var(--accent-pink);
+    color: white;
+}
+
+.api-button.primary:hover {
+    background-color: var(--accent-purple);
+}
+
+.feature-list {
+    list-style: none;
+    padding: 0;
+}
+
+.feature-list li {
+    background: var(--accent-yellow);
+    border: 2px solid var(--border-color);
+    border-radius: 4px;
+    padding: 1rem 1.5rem;
+    margin-bottom: 1rem;
+    box-shadow: none;
+    font-size: 1.1rem;
+    font-weight: 600;
+}
+
+.feature-list li::before {
+    content: "→ ";
+    color: var(--accent-purple);
+    font-weight: 600;
+}
+
+/* Code element styling - prevent wrapping */
+code {
+    background-color: var(--accent-yellow);
+    padding: 0.2rem 0.5rem;
+    border-radius: 4px;
+    font-family: 'Courier New', monospace;
+    white-space: nowrap;
+    font-size: 0.95em;
+}
+
+.back-link {
+    position: fixed;
+    top: 2rem;
+    left: 2rem;
+    z-index: 100;
+}
+
+/* Decorative character images */
+.api-decorative-char {
+    position: fixed;
+    z-index: 10;
+    pointer-events: none;
+    height: auto;
+    transition: all 0.3s ease;
+}
+
+/* Tennis Ball - top right corner */
+.api-char-tennis {
+    top: 5%;
+    right: 2%;
+    width: clamp(80px, 12vw, 140px);
+    animation: float 4s ease-in-out infinite;
+}
+
+/* Basketball - middle left */
+.api-char-basketball {
+    top: 35%;
+    left: 1%;
+    width: clamp(70px, 11vw, 130px);
+    animation: float 5s ease-in-out infinite;
+    animation-delay: 1s;
+}
+
+/* Golf Ball - bottom right */
+.api-char-golf {
+    bottom: 8%;
+    right: 3%;
+    width: clamp(60px, 10vw, 110px);
+    animation: float 4.5s ease-in-out infinite;
+    animation-delay: 2s;
+}
+
+@keyframes float {
+    0%, 100% {
+        transform: translateY(0px);
+    }
+    50% {
+        transform: translateY(-15px);
+    }
+}
+
+/* Hover effects */
+.api-char-tennis:hover,
+.api-char-basketball:hover,
+.api-char-golf:hover {
+    transform: scale(1.1) rotate(5deg);
+    pointer-events: auto;
+    cursor: pointer;
+}
+
+/* Mobile responsiveness */
+@media (max-width: 768px) {
+    .api-card {
+        padding: 1.5rem;
+    }
+
+    .button-group {
+        flex-direction: column;
+    }
+
+    .api-button {
+        width: 100%;
+        text-align: center;
+    }
+
+    /* Adjust character sizes for mobile */
+    .api-char-tennis {
+        width: clamp(50px, 10vw, 80px);
+        top: 3%;
+        right: 1%;
+        opacity: 0.7;
+    }
+
+    .api-char-basketball {
+        width: clamp(45px, 9vw, 70px);
+        top: 40%;
+        left: 0.5%;
+        opacity: 0.7;
+    }
+
+    .api-char-golf {
+        width: clamp(40px, 8vw, 65px);
+        bottom: 5%;
+        right: 1%;
+        opacity: 0.7;
+    }
+}
+
+@media (max-width: 480px) {
+    /* Hide some decorative elements on very small screens to reduce clutter */
+    .api-char-basketball {
+        opacity: 0.5;
+    }
+}

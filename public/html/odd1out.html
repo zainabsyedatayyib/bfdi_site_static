@@ -1,0 +1,368 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Find the Odd One Out</title>
+    <link rel="icon" href="https://preview.redd.it/what-do-you-guys-think-of-the-modernized-version-of-the-og-v0-orh6dxopfaie1.png?auto=webp&amp;s=bdbda55b1ee80bd6830214b4617cce696c63c1ef">
+    <link rel="stylesheet" href="../css/global.css">
+    <!-- css grid & other frontend -->
+    <style>
+        body.odd-one-out-page {
+            min-height: 100vh;
+            margin: 0;
+            color: #1a1a2e;
+            background:
+                radial-gradient(circle at 15% 15%, rgba(255, 225, 53, 0.7) 0 7rem, transparent 7.1rem),
+                radial-gradient(circle at 88% 82%, rgba(78, 205, 196, 0.42) 0 8.5rem, transparent 8.6rem),
+                #f7f4eb;
+        }
+
+        .odd-game-shell {
+            min-height: 100vh;
+            display: grid;
+            place-items: center;
+            padding: clamp(1rem, 4vw, 3rem);
+        }
+
+        .odd-page-character {
+            position: absolute;
+            z-index: 1;
+            height: auto;
+            pointer-events: none;
+            user-select: none;
+        }
+
+        .odd-page-character-tacoandfishmonster {
+            left: clamp(-1.5rem, 2vw, 2.5rem);
+            bottom: clamp(1rem, 5vh, 3.5rem);
+            width: clamp(150px, 26vw, 300px);
+        }
+
+        .odd-page-character-yellowface {
+            right: clamp(-2.5rem, 1vw, 1.5rem);
+            bottom: clamp(0rem, 2vh, 1.5rem);
+            width: clamp(150px, 24vw, 280px);
+        }
+
+        .odd-game-card {
+            width: min(720px, 100%);
+            position: relative;
+            z-index: 3;
+            border: 4px solid #1a1a2e;
+            border-radius: 8px;
+            background: rgba(255, 255, 255, 0.94);
+            overflow: hidden;
+        }
+
+        .odd-game-header {
+            display: flex;
+            align-items: flex-end;
+            justify-content: space-between;
+            gap: 1.25rem;
+            padding: clamp(1.25rem, 4vw, 2rem);
+            border-bottom: 3px solid #1a1a2e;
+            background: #ffe66d;
+        }
+
+        .odd-home,
+        .odd-home:visited {
+            display: inline-block;
+            margin-bottom: 0.75rem;
+            padding: 0.4rem 0.7rem;
+            border: 2px solid #1a1a2e;
+            border-radius: 4px;
+            background: #fff;
+            color: #1a1a2e;
+            font-size: 0.85rem;
+            font-weight: 900;
+            text-decoration: none;
+        }
+
+        .odd-home:hover {
+            background: #4ecdc4;
+            color: #1a1a2e;
+            text-decoration: none;
+        }
+
+        .odd-home:focus-visible {
+            outline: 3px solid #1a1a2e;
+            outline-offset: 3px;
+        }
+
+        .odd-kicker {
+            display: inline-block;
+            margin: 0 0 0.55rem;
+            font-size: 0.72rem;
+            font-weight: 900;
+            letter-spacing: 0.14em;
+            text-transform: uppercase;
+        }
+
+        .odd-game-header h1 {
+            margin: 0;
+            font-family: var(--headerfont);
+            font-size: clamp(2.1rem, 8vw, 4.25rem);
+            font-weight: 400;
+            line-height: 0.9;
+            letter-spacing: 0.04em;
+        }
+
+        .odd-lives {
+            flex: 0 0 auto;
+            min-width: 7.5rem;
+            padding: 0.65rem 0.8rem;
+            border: 3px solid #1a1a2e;
+            border-radius: 4px;
+            background: #fff;
+            text-align: center;
+        }
+
+        .odd-lives-label {
+            display: block;
+            margin-bottom: 0.2rem;
+            font-size: 0.65rem;
+            font-weight: 900;
+            letter-spacing: 0.12em;
+            text-transform: uppercase;
+        }
+
+        #livesCount {
+            display: block;
+            min-height: 1.15em;
+            font-size: 1.2rem;
+            font-weight: 900;
+            letter-spacing: 0.18em;
+        }
+
+        .odd-game-area {
+            min-height: 260px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            gap: 1rem;
+            padding: clamp(1.25rem, 5vw, 2.5rem);
+        }
+
+        .odd-status {
+            min-height: 2.3rem;
+            margin: 0;
+            padding: 0.55rem 0.8rem;
+            border: 2px solid #1a1a2e;
+            border-radius: 4px;
+            background: #f1eff8;
+            font-size: 0.95rem;
+            font-weight: 900;
+            text-align: center;
+        }
+
+        .odd-status[data-state="success"] {
+            background: #95e616;
+        }
+
+        .odd-status[data-state="wrong"] {
+            background: #ff9f43;
+        }
+
+        .odd-status[data-state="lost"] {
+            background: #ff6b9d;
+        }
+
+        .allthechoices {
+            display: grid;
+            width: 100%;
+            max-width: 515px;
+            grid-template-columns: repeat(auto-fit, minmax(min(100%, 80px), 1fr));
+            grid-auto-rows: 140px;
+            gap: 7px;
+            place-items: center;
+        }
+
+        .allthechoices img {
+            width: min(80px, 100%);
+            height: 140px;
+            display: block;
+            object-fit: contain;
+            border: 3px solid transparent;
+            border-radius: 4px;
+            background: #fff;
+            cursor: pointer;
+            transition: border-color 0.12s ease, background-color 0.12s ease, opacity 0.12s ease;
+        }
+        
+        .allthechoices img:active {
+            opacity: 0.72;
+        }
+
+        .allthechoices img.odd-revealed {
+            border-color: #1a1a2e;
+            background: #ffe66d;
+        }
+
+        #playAgain[hidden] {
+            display: none;
+        }
+
+        @media (max-width: 420px) {
+            .odd-game-header {
+                align-items: center;
+            }
+
+            .odd-lives {
+                min-width: 6.5rem;
+            }
+        }
+    </style>
+</head>
+<body class="odd-one-out-page">
+    <main class="odd-game-shell">
+        <img class="odd-page-character odd-page-character-tacoandfishmonster" src="https://cdn.comic.studio/images/bfdiseries/characters/6b67cc2daf14deec0a3dd5b33bd21f71.png?filename=TacoFishMonster.png" alt="">
+        <img class="odd-page-character odd-page-character-yellowface" src="https://cdn.comic.studio/images/bfdiseries/characters/b7fa90cdd1435c22e4486197551b76bd.png?filename=IMG_8356_2.png" alt="">
+        <section class="odd-game-card" aria-labelledby="oddTitle">
+            <header class="odd-game-header">
+                <div>
+                    <a class="odd-home" href="index.html">Go home</a><br>
+                    <p class="odd-kicker">Find the difference</p>
+                    <h1 id="oddTitle">Odd One Out</h1>
+                </div>
+                <div class="odd-lives" aria-label="Lives remaining">
+                    <span class="odd-lives-label">Lives</span>
+                    <span id="livesCount" aria-live="polite">● ● ●</span>
+                </div>
+            </header>
+            <div class="odd-game-area">
+                <p class="odd-status" id="gameStatus" role="status" aria-live="polite" data-state="ready">Choose the odd one.</p>
+                <div class="allthechoices" aria-label="Character choices">
+
+                </div>
+            </div>
+            <button id="playAgain" type="button" hidden>Play again</button>
+        </section>
+    </main>
+    <script>
+        let lives = 3;
+        let roundActive = false; // tracks whether the player can still make guesses.
+        /* ^ Click handlers check it so extra clicks during the four-second result delay don’t schedule cleanup multiple times. It also stops delayed “wrong guess” messages from overwriting the result. */ 
+        let main_img;
+        let odd_img; 
+
+        const status = document.getElementById("gameStatus");
+        const livesCount = document.getElementById("livesCount");
+        const playAgainBtn = document.getElementById("playAgain");
+        const allchoices = document.querySelector(".allthechoices");
+        
+        function initGame(){
+            roundActive = true;
+            playAgainBtn.hidden = true;
+            let random_amount = Math.floor(Math.random() * (50 - 10 + 1)) + 10;
+            let which_img_num = Math.floor(Math.random() * (5 - 1 + 1)) + 1;;
+            let odd_oneout = Math.floor(Math.random() * (random_amount - 0 + 1)) + 0;
+            status.textContent = "Round started!";
+            status.dataset.state = "started"; // status.dataset.state = "foo" is data-state="foo", which is used by css to manipulate the status element depending on it (e.g changing bg color)
+
+            console.log(random_amount);
+            console.log(which_img_num);
+            console.log(odd_oneout);
+
+            switch (which_img_num) {
+                case 1:
+                    main_img = "https://cdn.comic.studio/images/bfdiseries/characters/d556477ab792414fc438d2c00616dca4.png?filename=Oni5.png";
+                    odd_img = "https://cdn.comic.studio/images/bfdiseries/characters/a70720b297c4487df3d8e37e830470a4.png?filename=Oni4.png";
+                    break;
+                case 2:
+                    main_img = "https://cdn.comic.studio/images/bfdiseries/characters/20827a403d1acc38a8bb77e1511a2482.png?filename=HD_David.png";
+                    odd_img = "https://cdn.comic.studio/images/bfdiseries/characters/f9554ccf56673611ca58cebe3116fd9c.png?filename=Lewis_but_accurate.png";
+                    break;
+                case 3:
+                    main_img = "https://cdn.comic.studio/images/bfdiseries/props/584177f27172f9b28a7281ee5c3540de.png?filename=image_3.png";
+                    odd_img = "https://cdn.comic.studio/images/bfdiseries/props/6b65638c4b89ad61a04281b05bf628e7.png?filename=image_7.png";
+                    console.log(main_img);
+                    console.log(odd_img);
+                    break;
+                case 4: 
+                    main_img = "https://cdn.comic.studio/images/bfdiseries/characters/9c66fb72ea523d9e2aab7e37c2161a79.png?filename=IMG_3173-removebg-preview.png";
+                    odd_img = "https://cdn.comic.studio/images/bfdiseries/characters/2911c116a18d0e9a55254a7638cc8bae.png?filename=IMG_3174-removebg-preview.png";
+                    break;
+                case 5:
+                    main_img = "https://cdn.comic.studio/images/bfdiseries/characters/77698c2f226bf8a83b78dd13b988534c.png?filename=IMG_0173.png";
+                    odd_img = "https://cdn.comic.studio/images/bfdiseries/characters/32ece0129aea92453e2b98991bc300bf.png?filename=image_74.png";
+                    break;
+                default:
+                    console.error("Issue with which_img variable. Doesn't range from 1-5");
+                    break;
+            }
+
+            for (let i = 0; i <= random_amount; i++){
+                const img = document.createElement("img");
+                if (i == odd_oneout) {
+                    img.classList.add("choice_theodd1");
+                    img.src = odd_img;
+                    allchoices.appendChild(img);
+                } else {
+                    img.classList.add("choice_odd1outgame");
+                    img.src = main_img;
+                    allchoices.appendChild(img);
+                }    
+                console.log(img.classList);
+                console.log(document.querySelector(".choice_theodd1"));   
+            }
+            
+            document.querySelector(".choice_theodd1").addEventListener("click", youfoundit);
+            document.querySelectorAll(".choice_odd1outgame").forEach((choice) => {
+                choice.addEventListener("click", tryagain);
+            }); 
+        }
+
+        function youfoundit(){
+            if (!roundActive) return;
+            roundActive = false;
+            status.textContent = "Yoylecake! You found it.";
+            status.dataset.state = "success";
+            livesCount.textContent = "●".repeat(lives).split("").join(" ");
+            setTimeout(endthegame, 3000);
+        }
+
+        function tryagain(){
+            if (!roundActive) return;
+            lives -= 1;
+            if (lives == 0){
+                youlost(); 
+                return;
+            } 
+            setTimeout(() => {
+                if (!roundActive) return;
+                status.textContent = "Not that one.";
+                status.dataset.state = "wrong";
+                livesCount.textContent = "●".repeat(lives).split("").join(" ");
+            }, 500);  
+        }
+
+        function youlost(){
+            if (!roundActive) return;
+            roundActive = false;
+            status.textContent = "Round over. The odd one is highlighted!";
+            status.dataset.state = "lost";
+            livesCount.textContent = "—";
+            const oddChoice = allchoices.querySelector(".choice_theodd1");
+            oddChoice.classList.add("odd-revealed");
+            oddChoice.scrollIntoView({ block: "nearest", inline: "nearest" });
+            setTimeout(endthegame, 3000);
+        }
+
+        function endthegame(){
+            allchoices.replaceChildren();
+
+            lives = 3;
+            status.textContent = "Ready for another round, yeah yeah yeah!";
+            status.dataset.state = "ready";
+            livesCount.textContent = "● ● ●";
+            playAgainBtn.hidden = false;
+        }
+
+        playAgainBtn.addEventListener("click", initGame);
+
+        initGame();
+    </script>
+</body>
+</html>

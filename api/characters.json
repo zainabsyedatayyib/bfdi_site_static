@@ -1,0 +1,934 @@
+{
+    "code": 200,
+    "status": "OK",
+    "things2search": {
+        "8ball": {
+            "name": "8-Ball",
+            "role": "Contestant",
+            "desc": "A black pool ball with an indifferent tone and no favorite number.",
+            "image": "../../api/img_pack/8ball.jpg",
+            "allies": [],
+            "enemies": [],
+            "seasons": ["Season 4 (BFB)","Season 4 (BFB)","Season 5 (TPOT)"]
+        },
+        "balloony": {
+            "name": "Balloony",
+            "role": "Contestant",
+            "desc": "A self-reliant, funny-sounding balloon.",
+            "image": "../../api/img_pack/balloony.jpg",
+            "allies": [],
+            "enemies": [],
+            "seasons": ["Season 4 (BFB)","Season 4 (BFB)","Season 5 (TPOT)"]
+        },
+        "barfbag": {
+            "name": "Barf Bag",
+            "role": "Contestant",
+            "desc": "A bag of vomit with a high opinion of herself, who believes she is smart and sensible.",
+            "image": "../../api/img_pack/barfbag.webp",
+            "allies": [],
+            "enemies": [],
+            "seasons": [
+                "Season 4 (BFB)",
+                "Season 5 (TPOT)"
+            ]
+        },
+        "basketball": {
+            "name": "Basketball",
+            "role": "Contestant",
+            "desc": "A bouncy, intelligent, and often follower-type basketball who is always in the middle of the action.",
+            "image": "../../api/img_pack/basketball.png",
+            "allies": [],
+            "enemies": [],
+            "seasons": [
+                "Season 4 (BFB)",
+                "Season 5 (TPOT)"
+            ]
+        },
+        "bell": {
+            "name": "Bell",
+            "role": "Contestant",
+            "desc": "A metal bell with a string she hates having pulled, and friend to Taco, Yellow Face and Gelatin.",
+            "image": "../../api/img_pack/bell.webp",
+            "allies": [
+                "Taco",
+                "Yellow Face",
+                "Gelatin"
+            ],
+            "enemies": [],
+            "seasons": [
+                "Season 4 (BFB)",
+                "Season 5 (TPOT)"
+            ]
+        },
+        "blackhole": {
+            "name": "Black Hole",
+            "role": "Contestant",
+            "desc": "A humble, easygoing black hole who sucks things in, spouts trivia, and is in constant demand for help.",
+            "image": "../../api/img_pack/blackhole.jpg",
+            "allies": [],
+            "enemies": [],
+            "seasons": [
+                "Season 4 (BFB)",
+                "Season 5 (TPOT)"
+            ]
+        },
+        "blocky": {
+            "name": "Blocky",
+            "role": "Contestant",
+            "desc": "A mischievous red block who loves pranking people, especially popping Bubble, and founded \"Blocky's Funny Doings International\".",
+            "image": "../../api/img_pack/blocky.webp",
+            "allies": [],
+            "enemies": [],
+            "seasons": ["Season 1 (BFDI)","Season 4 (BFB)","Season 4 (BFB)","Season 5 (TPOT)"]
+        },
+        "bomby": {
+            "name": "Bomby",
+            "role": "Contestant",
+            "desc": "A cartoon bomb afraid of exploding, always holding a banana and fiercely protective of it.",
+            "image": "../../api/img_pack/bomby.png",
+            "allies": [],
+            "enemies": [],
+            "seasons": ["Season 2 (BFDIA)","Season 4 (BFB)","Season 4 (BFB)","Season 5 (TPOT)"]
+        },
+        "book": {
+            "name": "Book",
+            "role": "Contestant",
+            "desc": "A book that is also a dictionary, and a fiercely protective friend of Ice Cube.",
+            "image": "../../api/img_pack/bookL.png",
+            "allies": [
+                "Ice Cube"
+            ],
+            "enemies": [],
+            "seasons": ["Season 2 (BFDIA)","Season 4 (BFB)","Season 4 (BFB)","Season 5 (TPOT)"]
+        },
+        "bottle": {
+            "name": "Bottle",
+            "role": "Contestant",
+            "desc": "A silly, loud, optimistic bottle who copies others and loves cake.",
+            "image": "../../api/img_pack/bottle.webp",
+            "allies": [],
+            "enemies": [],
+            "seasons": [
+                "Season 4 (BFB)",
+                "Season 5 (TPOT)"
+            ]
+        },
+        "bracelety": {
+            "name": "Bracelety",
+            "role": "Contestant",
+            "desc": "A loud, hyperactive silicone bracelet devoted to cheering on Ice Cube.",
+            "image": "../../api/img_pack/bracelety.jpg",
+            "allies": [
+                "Ice Cube"
+            ],
+            "enemies": [],
+            "seasons": ["Season 4 (BFB)","Season 4 (BFB)","Season 5 (TPOT)"]
+        },
+        "bubble": {
+            "name": "Bubble",
+            "role": "Contestant",
+            "desc": "A soap bubble who is cheerful and carefree yet courageous; Match is her best friend.",
+            "image": "../../api/img_pack/bubble.webp",
+            "allies": [
+                "Match"
+            ],
+            "enemies": [],
+            "seasons": ["Season 1 (BFDI)","Season 4 (BFB)","Season 4 (BFB)","Season 5 (TPOT)"]
+        },
+        "cake": {
+            "name": "Cake",
+            "role": "Contestant",
+            "desc": "A blushing slice of chocolate cake who leans on others for emotional support, especially Loser.",
+            "image": "../../api/img_pack/cake.jpg",
+            "allies": [
+                "Loser"
+            ],
+            "enemies": [],
+            "seasons": [
+                "Season 4 (BFB)",
+                "Season 5 (TPOT)"
+            ]
+        },
+        "clock": {
+            "name": "Clock",
+            "role": "Contestant",
+            "desc": "A chill clock who has been unofficially adopted by Four and X, though he has gone obsessive at some point.",
+            "image": "../../api/img_pack/clock.jpg",
+            "allies": [
+                "Four",
+                "X"
+            ],
+            "enemies": [],
+            "seasons": [
+                "Season 4 (BFB)",
+                "Season 5 (TPOT)"
+            ]
+        },
+        "cloudy": {
+            "name": "Cloudy",
+            "role": "Contestant",
+            "desc": "A puffy cloud who collects trinkets, favorite numbers and friends, and cheers on his team.",
+            "image": "../../api/img_pack/cloudy.webp",
+            "allies": [],
+            "enemies": [],
+            "seasons": [
+                "Season 4 (BFB)",
+                "Season 5 (TPOT)"
+            ]
+        },
+        "coiny": {
+            "name": "Coiny",
+            "role": "Contestant",
+            "desc": "A small copper coin who bakes dirt, gives long speeches, and is Firey’s lifelong rival.",
+            "image": "../../api/img_pack/coiny.jpg",
+            "allies": [],
+            "enemies": [
+                "Firey"
+            ],
+            "seasons": ["Season 1 (BFDI)","Season 4 (BFB)","Season 4 (BFB)","Season 5 (TPOT)"]
+        },
+        "david": {
+            "name": "David",
+            "role": "Contestant",
+            "desc": "A human among objects: antisocial, endlessly cloned in Davidland, and quick to cry “Aw, Seriously?”",
+            "image": "../../api/img_pack/david.jpg",
+            "allies": [],
+            "enemies": [],
+            "seasons": ["Season 1 (BFDI)","Season 4 (BFB)","Season 4 (BFB)","Season 5 (TPOT)"]
+        },
+        "donut": {
+            "name": "Donut",
+            "role": "Contestant",
+            "desc": "A cherry-filled, responsible donut who gives motivational speeches and knows he is unpopular.",
+            "image": "../../api/img_pack/donut.jpg",
+            "allies": [],
+            "enemies": [],
+            "seasons": ["Season 2 (BFDIA)","Season 4 (BFB)","Season 4 (BFB)","Season 5 (TPOT)"]
+        },
+        "dora": {
+            "name": "Dora",
+            "role": "Contestant",
+            "desc": "A non-object who eats islands, speaks the language Insulavoric, and strongly dislikes David.",
+            "image": "../../api/img_pack/dora.png",
+            "allies": [],
+            "enemies": [
+                "David"
+            ],
+            "seasons": ["Season 2 (BFDIA)","Season 4 (BFB)","Season 4 (BFB)","Season 5 (TPOT)"]
+        },
+        "eggy": {
+            "name": "Eggy",
+            "role": "Contestant",
+            "desc": "A confident egg who cracks easily and is quick to point out others’ flaws.",
+            "image": "../../api/img_pack/eggy.jpg",
+            "allies": [],
+            "enemies": [],
+            "seasons": [
+                "Season 4 (BFB)",
+                "Season 5 (TPOT)"
+            ]
+        },
+        "eraser": {
+            "name": "Eraser",
+            "role": "Contestant",
+            "desc": "An impatient, too-cool eraser who is best friends with Pen and Blocky and surprisingly scared of pentagons.",
+            "image": "../../api/img_pack/eraser.jpg",
+            "allies": [
+                "Pen",
+                "Blocky"
+            ],
+            "enemies": [],
+            "seasons": ["Season 1 (BFDI)","Season 4 (BFB)","Season 4 (BFB)","Season 5 (TPOT)"]
+        },
+        "evilleafy": {
+            "name": "Evil Leafy",
+            "role": "Villain",
+            "desc": "Evil Leafy is the evil counterpart of Leafy and main antagonist of BFDIA who consumes objects and glows bright red.",
+            "image": "../../api/img_pack/evilleafy.png",
+            "allies": [],
+            "enemies": [],
+            "seasons": ["Season 2 (BFDIA)","Season 4 (BFB)","Season 4 (BFB)","Season 5 (TPOT)"]
+        },
+        "fanny": {
+            "name": "Fanny",
+            "role": "Contestant",
+            "desc": "A bold electric fan who shouts that he “hates” everything.",
+            "image": "../../api/img_pack/fanny.jpg",
+            "allies": [],
+            "enemies": [],
+            "seasons": [
+                "Season 4 (BFB)",
+                "Season 5 (TPOT)"
+            ]
+        },
+        "firey": {
+            "name": "Firey",
+            "role": "Winner",
+            "desc": "A fire who loves to win, is fond of compliments, and fears heights.",
+            "image": "../../imgs/fireyM.png",
+            "allies": [],
+            "enemies": [],
+            "seasons": ["Season 1 (BFDI)","Season 4 (BFB)","Season 4 (BFB)","Season 5 (TPOT)"]
+        },
+        "fireyjr": {
+            "name": "Firey Jr",
+            "role": "Contestant",
+            "desc": "A small flame who protects his friends yet is largely insensitive and quick to name-call.",
+            "image": "../../api/img_pack/fireyjr.webp",
+            "allies": [],
+            "enemies": [],
+            "seasons": ["Season 4 (BFB)","Season 4 (BFB)","Season 5 (TPOT)"]
+        },
+        "flower": {
+            "name": "Flower",
+            "role": "Contestant",
+            "desc": "A fashionable, perpetually angry flower who insists she is beautiful.",
+            "image": "../../api/img_pack/flowerL.png",
+            "allies": [],
+            "enemies": [],
+            "seasons": ["Season 1 (BFDI)","Season 4 (BFB)","Season 4 (BFB)","Season 5 (TPOT)"]
+        },
+        "foldy": {
+            "name": "Foldy",
+            "role": "Contestant",
+            "desc": "A glider-like folded paper who holds grudges and is Stapy’s best friend.",
+            "image": "../../api/img_pack/foldy.jpg",
+            "allies": [
+                "Stapy"
+            ],
+            "enemies": [],
+            "seasons": [
+                "Season 4 (BFB)",
+                "Season 5 (TPOT)"
+            ]
+        },
+        "fries": {
+            "name": "Fries",
+            "role": "Contestant",
+            "desc": "A salty box of six potato fries who values leadership and is best friends with Puffball.",
+            "image": "../../api/img_pack/fries.png",
+            "allies": [
+                "Puffball"
+            ],
+            "enemies": [],
+            "seasons": ["Season 2 (BFDIA)","Season 4 (BFB)","Season 4 (BFB)","Season 5 (TPOT)"]
+        },
+        "gaty": {
+            "name": "Gaty",
+            "role": "Contestant",
+            "desc": "A wooden picket gate who holds everyone to a high standard and tells them when they are wrong.",
+            "image": "../../api/img_pack/gaty.webp",
+            "allies": [],
+            "enemies": [],
+            "seasons": [
+                "Season 4 (BFB)",
+                "Season 5 (TPOT)"
+            ]
+        },
+        "gelatin": {
+            "name": "Gelatin",
+            "role": "Contestant",
+            "desc": "A green, goofy gelatin that likes to be friendly and unserious.",
+            "image": "../../api/img_pack/gelatin.webp",
+            "allies": [],
+            "enemies": [],
+            "seasons": ["Season 2 (BFDIA)","Season 4 (BFB)","Season 4 (BFB)","Season 5 (TPOT)"]
+        },
+        "golfball": {
+            "name": "Golf Ball",
+            "role": "Contestant",
+            "desc": "A bossy scientist but usually correct planner and the author of the Book of BFDI Tips and Tricks.",
+            "image": "../../api/img_pack/golfball.png",
+            "allies": [],
+            "enemies": [],
+            "seasons": ["Season 1 (BFDI)","Season 4 (BFB)","Season 4 (BFB)","Season 5 (TPOT)"]
+        },
+        "grassy": {
+            "name": "Grassy",
+            "role": "Contestant",
+            "desc": "A tuft of grass who speaks of himself in the third person and likes sitting on people.",
+            "image": "../../api/img_pack/grassy.webp",
+            "allies": [],
+            "enemies": [],
+            "seasons": [
+                "Season 4 (BFB)",
+                "Season 5 (TPOT)"
+            ]
+        },
+        "icecube": {
+            "name": "Ice Cube",
+            "role": "Contestant",
+            "desc": "A cold, quiet ice cube who rarely speaks but always gets her revenge.",
+            "image": "../../imgs/ice_cube.png",
+            "allies": [],
+            "enemies": [],
+            "seasons": ["Season 1 (BFDI)","Season 4 (BFB)","Season 4 (BFB)","Season 5 (TPOT)"]
+        },
+        "leafy": {
+            "name": "Leafy",
+            "role": "Contestant",
+            "desc": "An outwardly sweet, relentlessly enthusiastic leaf whose eagerness often backfires on others.",
+            "image": "../../imgs/leafy.jpg",
+            "allies": [],
+            "enemies": [],
+            "seasons": ["Season 1 (BFDI)","Season 4 (BFB)","Season 4 (BFB)","Season 5 (TPOT)"]
+        },
+        "lightning": {
+            "name": "Lightning",
+            "role": "Contestant",
+            "desc": "A lightning bolt who loves zapping people, especially Flower, mostly to please others.",
+            "image": "../../api/img_pack/lightning.webp",
+            "allies": [],
+            "enemies": [],
+            "seasons": [
+                "Season 4 (BFB)",
+                "Season 5 (TPOT)"
+            ]
+        },
+        "liy": {
+            "name": "Liy",
+            "role": "Contestant",
+            "desc": "A curious, adventurous, somewhat pushy plastic light switch.",
+            "image": "../../api/img_pack/liy.webp",
+            "allies": [],
+            "enemies": [],
+            "seasons": [
+                "Season 4 (BFB)",
+                "Season 5 (TPOT)"
+            ]
+        },
+        "lollipop": {
+            "name": "Lollipop",
+            "role": "Contestant",
+            "desc": "An sassy, stylish lollipop who judges people by their looks and sells fork repellent on the side.",
+            "image": "../../api/img_pack/lollipop.webp",
+            "allies": [],
+            "enemies": [],
+            "seasons": ["Season 4 (BFB)","Season 4 (BFB)","Season 5 (TPOT)"]
+        },
+        "loser": {
+            "name": "Loser",
+            "role": "Contestant",
+            "desc": "A kindhearted ivory cube and the cast’s most popular contestant, despite his name.",
+            "image": "../../api/img_pack/loser.webp",
+            "allies": [],
+            "enemies": [],
+            "seasons": ["Season 4 (BFB)","Season 4 (BFB)","Season 5 (TPOT)"]
+        },
+        "marker": {
+            "name": "Marker",
+            "role": "Contestant",
+            "desc": "A cheerful purple marker who loves his friend group, sings, and dances.",
+            "image": "../../imgs/markerM.png",
+            "allies": [],
+            "enemies": [],
+            "seasons": [
+                "Season 4 (BFB)",
+                "Season 5 (TPOT)"
+            ]
+        },
+        "match": {
+            "name": "Match",
+            "role": "Contestant",
+            "desc": "A lively matchstick who loves her best friends, and has been inseperable with Pencil. ",
+            "image": "../../api/img_pack/match.png",
+            "allies": [
+                "Pencil"
+            ],
+            "enemies": [],
+            "seasons": ["Season 1 (BFDI)","Season 4 (BFB)","Season 4 (BFB)","Season 5 (TPOT)"]
+        },
+        "naily": {
+            "name": "Naily",
+            "role": "Contestant",
+            "desc": "A self-confident nail who loves to spear things and make puns.",
+            "image": "../../api/img_pack/naily.webp",
+            "allies": [],
+            "enemies": [],
+            "seasons": [
+                "Season 4 (BFB)",
+                "Season 5 (TPOT)"
+            ]
+        },
+        "needle": {
+            "name": "Needle",
+            "role": "Contestant",
+            "desc": "A competitive sewing needle who hates being called “Needy.”",
+            "image": "../../api/img_pack/needle.png",
+            "allies": [],
+            "enemies": [],
+            "seasons": ["Season 1 (BFDI)","Season 4 (BFB)","Season 4 (BFB)","Season 5 (TPOT)"]
+        },
+        "nickel": {
+            "name": "Nickel",
+            "role": "Contestant",
+            "desc": "A silly, fun nickel that spouts goofy nonsense and is voiced by Adam Katz, creator of Inanimate Insanity.",
+            "image": "../../api/img_pack/nickel.png",
+            "allies": [],
+            "enemies": [],
+            "seasons": ["Season 2 (BFDIA)","Season 4 (BFB)","Season 4 (BFB)","Season 5 (TPOT)"]
+        },
+        "pen": {
+            "name": "Pen",
+            "role": "Contestant",
+            "desc": "A cool ballpoint pen who loves shortcuts and has run up enormous debt through empty promises.",
+            "image": "../../api/img_pack/pen.webp",
+            "allies": [],
+            "enemies": [],
+            "seasons": ["Season 1 (BFDI)","Season 4 (BFB)","Season 4 (BFB)","Season 5 (TPOT)"]
+        },
+        "pencil": {
+            "name": "Pencil",
+            "role": "Contestant",
+            "desc": "A demanding pencil who is the leader of her friend group and sometimes a control freak.",
+            "image": "../../api/img_pack/pencil.png",
+            "allies": [],
+            "enemies": [],
+            "seasons": ["Season 1 (BFDI)","Season 4 (BFB)","Season 4 (BFB)","Season 5 (TPOT)"]
+        },
+        "pie": {
+            "name": "Pie",
+            "role": "Contestant",
+            "desc": "A mellow, laid-back blueberry pie who explodes when her emotions peak.",
+            "image": "../../api/img_pack/pie.webp",
+            "allies": [],
+            "enemies": [],
+            "seasons": [
+                "Season 4 (BFB)",
+                "Season 5 (TPOT)"
+            ]
+        },
+        "pillow": {
+            "name": "Pillow",
+            "role": "Contestant",
+            "desc": "A fluffy, unpredictable pillow and self-styled scientist whose research is often faulty.",
+            "image": "../../api/img_pack/pillow.webp",
+            "allies": [],
+            "enemies": [],
+            "seasons": [
+                "Season 4 (BFB)",
+                "Season 5 (TPOT)"
+            ]
+        },
+        "pin": {
+            "name": "Pin",
+            "role": "Contestant",
+            "desc": "A fierce pin who loves paprika and is best friends with Coiny.",
+            "image": "../../imgs/pin.png",
+            "allies": [
+                "Coiny"
+            ],
+            "enemies": [],
+            "seasons": ["Season 1 (BFDI)","Season 4 (BFB)","Season 4 (BFB)","Season 5 (TPOT)"]
+        },
+        "profily": {
+            "name": "Profily",
+            "role": "Contestant",
+            "desc": "A calm, kind,  default YouTube profile picture whom everybody ignores.",
+            "image": "../../imgs/profily.png",
+            "allies": [],
+            "enemies": [],
+            "seasons": ["Season 4 (BFB)","Season 4 (BFB)","Season 5 (TPOT)"]
+        },
+        "puffball": {
+            "name": "Puffball",
+            "role": "Contestant",
+            "desc": "A pink, fluffy, flying creature of unknown species who sings the song \"Yeah, who? I wanna know!\".",
+            "image": "../../api/img_pack/puffball.webp",
+            "allies": [],
+            "enemies": [],
+            "seasons": ["Season 2 (BFDIA)","Season 4 (BFB)","Season 4 (BFB)","Season 5 (TPOT)"]
+        },
+        "remote": {
+            "name": "Remote",
+            "role": "Contestant",
+            "desc": "A robotic-voiced remote who runs on batteries and wants to be seen as a person, not a tool.",
+            "image": "../../api/img_pack/remote.webp",
+            "allies": [],
+            "enemies": [],
+            "seasons": [
+                "Season 4 (BFB)",
+                "Season 5 (TPOT)"
+            ]
+        },
+        "robotflower": {
+            "name": "Robot Flower",
+            "role": "Contestant",
+            "desc": "A demanding, competitive mechanical version of Flower who believes she has more integrity.",
+            "image": "../../api/img_pack/robotflower.webp",
+            "allies": [],
+            "enemies": [],
+            "seasons": [
+                "Season 4 (BFB)",
+                "Season 5 (TPOT)"
+            ]
+        },
+        "roboty": {
+            "name": "Roboty",
+            "role": "Contestant",
+            "desc": "A conflict-avoiding red robot who speaks only in Morse code.",
+            "image": "../../api/img_pack/roboty.webp",
+            "allies": [],
+            "enemies": [],
+            "seasons": ["Season 4 (BFB)","Season 4 (BFB)","Season 5 (TPOT)"]
+        },
+        "rocky": {
+            "name": "Rocky",
+            "role": "Contestant",
+            "desc": "A rock who barfs instead of speaking, using vomit to propel himself and create art.",
+            "image": "../../api/img_pack/rocky.webp",
+            "allies": [],
+            "enemies": [],
+            "seasons": ["Season 1 (BFDI)","Season 4 (BFB)","Season 4 (BFB)","Season 5 (TPOT)"]
+        },
+        "ruby": {
+            "name": "Ruby",
+            "role": "Contestant",
+            "desc": "A sweet, sensitive gem whose scatterbrained impulsiveness leads to mistakes. She is energetic, has around a dozen sisters, and loves gumdrops.",
+            "image": "../../imgs/rubyM.png",
+            "allies": [],
+            "enemies": [],
+            "seasons": ["Season 2 (BFDIA)","Season 4 (BFB)","Season 4 (BFB)","Season 5 (TPOT)"]
+        },
+        "saw": {
+            "name": "Saw",
+            "role": "Contestant",
+            "desc": "A sharp, heat-resistant saw who may not enjoy being held and likes experimenting with handles.",
+            "image": "../../api/img_pack/saw.webp",
+            "allies": [],
+            "enemies": [],
+            "seasons": [
+                "Season 4 (BFB)",
+                "Season 5 (TPOT)"
+            ]
+        },
+        "snowball": {
+            "name": "Snowball",
+            "role": "Contestant",
+            "desc": "A proud, powerful snowball who thinks everyone would be helpless without him.",
+            "image": "../../api/img_pack/snowball.webp",
+            "allies": [],
+            "enemies": [],
+            "seasons": ["Season 1 (BFDI)","Season 4 (BFB)","Season 4 (BFB)","Season 5 (TPOT)"]
+        },
+        "spongy": {
+            "name": "Spongy",
+            "role": "Contestant",
+            "desc": "A greasy yellow sponge whom most find gross, but who excels at carrying bread.",
+            "image": "../../api/img_pack/spongy.webp",
+            "allies": [],
+            "enemies": [],
+            "seasons": ["Season 1 (BFDI)","Season 4 (BFB)","Season 4 (BFB)","Season 5 (TPOT)"]
+        },
+        "stapy": {
+            "name": "Stapy",
+            "role": "Contestant",
+            "desc": "A curious, game-loving stapler and Foldy’s best friend.",
+            "image": "../../api/img_pack/stapy.webp",
+            "allies": [
+                "Foldy"
+            ],
+            "enemies": [],
+            "seasons": ["Season 4 (BFB)","Season 4 (BFB)","Season 5 (TPOT)"]
+        },
+        "taco": {
+            "name": "Taco",
+            "role": "Contestant",
+            "desc": "A soft-shell fish taco who leads naturally but expects too much of her team.",
+            "image": "../../api/img_pack/taco.webp",
+            "allies": [],
+            "enemies": [],
+            "seasons": ["Season 4 (BFB)","Season 4 (BFB)","Season 5 (TPOT)"]
+        },
+        "teardrop": {
+            "name": "Teardrop",
+            "role": "Contestant",
+            "desc": "A mysterious teardrop who does not speak and is smart, competitive and impulsive.",
+            "image": "../../api/img_pack/teardrop.png",
+            "allies": [],
+            "enemies": [],
+            "seasons": ["Season 1 (BFDI)","Season 4 (BFB)","Season 4 (BFB)","Season 5 (TPOT)"]
+        },
+        "tennisball": {
+            "name": "Tennis Ball",
+            "role": "Contestant",
+            "desc": "A curious, smart tennis ball who is Golf Ball’s best friend and touchy about being called clumsy.",
+            "image": "../../api/img_pack/tennisball.png",
+            "allies": [
+                "Golf Ball"
+            ],
+            "enemies": [],
+            "seasons": ["Season 1 (BFDI)","Season 4 (BFB)","Season 4 (BFB)","Season 5 (TPOT)"]
+        },
+        "tree": {
+            "name": "Tree",
+            "role": "Contestant",
+            "desc": "A tree with leaves who knows what not to do in a crisis and “leafs” when fed up.",
+            "image": "../../api/img_pack/tree.webp",
+            "allies": [],
+            "enemies": [],
+            "seasons": [
+                "Season 4 (BFB)",
+                "Season 5 (TPOT)"
+            ]
+        },
+        "tv": {
+            "name": "TV",
+            "role": "Contestant",
+            "desc": "A flat-screen who rarely speaks and communicates through videos.",
+            "image": "../../api/img_pack/tv.webp",
+            "allies": [],
+            "enemies": [],
+            "seasons": [
+                "Season 4 (BFB)",
+                "Season 5 (TPOT)"
+            ]
+        },
+        "woody": {
+            "name": "Woody",
+            "role": "Contestant",
+            "desc": "A fragile balsa-wood block who is afraid of almost everything, including fire and bubbles.",
+            "image": "../../api/img_pack/woody.png",
+            "allies": [],
+            "enemies": [],
+            "seasons": ["Season 1 (BFDI)","Season 4 (BFB)","Season 4 (BFB)","Season 5 (TPOT)"]
+        },
+        "yellowface": {
+            "name": "Yellow Face",
+            "role": "Contestant",
+            "desc": "A perpetually happy salesperson who wanders off to promote his latest products.",
+            "image": "../../api/img_pack/yellowface.webp",
+            "allies": [],
+            "enemies": [],
+            "seasons": ["Season 2 (BFDIA)","Season 4 (BFB)","Season 4 (BFB)","Season 5 (TPOT)"]
+        },
+        "one": {
+            "name": "One",
+            "role": "Villain",
+            "desc": "An blue Algebralien numeral and antagonist of TPOT.",
+            "image": "../../api/img_pack/one.png",
+            "allies": [],
+            "enemies": [],
+            "seasons": [
+                "Season 4 (BFB)",
+                "Season 5 (TPOT)"
+            ]
+        },
+        "closedmoon": {
+            "name": "Closed Moon",
+            "role": "Landmark",
+            "desc": "The Closed Moon is the moon shown in TPOT, the sixth season of BFDI, shown with its center intact.",
+            "image": "../../api/img_pack/closed_moon.png",
+            "allies": [],
+            "enemies": [],
+            "seasons": []
+        },
+        "crackedmoon": {
+            "name": "Cracked Moon",
+            "role": "Landmark",
+            "desc": "The Cracked Moon is the moon shown in TPOT, the sixth season of BFDI, after being cracked open.",
+            "image": "../../api/img_pack/cracked_moon.png",
+            "allies": [],
+            "enemies": [],
+            "seasons": []
+        },
+        "announcer": {
+            "name": "Announcer",
+            "image": "../../api/img_pack/announcer.webp",
+            "role": "Host",
+            "desc": "A dark gray speaker box who hosts BFDI and BFDIE; sadistic, wasteful with the budget, and fond of calling Needle “Needy” on purpose.",
+            "allies": [],
+            "enemies": [],
+            "seasons": ["Season 1 (BFDI)","Season 6 (BFDIE)","Season 4 (BFB)","Season 4 (BFB)","Season 5 (TPOT)"]
+        },
+        "four": {
+            "name": "Four",
+            "image": "../../api/img_pack/four.webp",
+            "role": "Host",
+            "desc": "A chaotic Algebralien numeral who is BFB’s main host and antagonist.",
+            "allies": ["X"],
+            "enemies": ["One", "Two"],
+            "seasons": ["Season 4 (BFB)","Season 4 (BFB)","Season 5 (TPOT)"]
+        },
+        "x": {
+            "name": "X",
+            "image": "../../api/img_pack/x.webp",
+            "role": "Host",
+            "desc": "A variable who co-hosts BFB as Four’s assistant and appears in more BFB episodes than any other host.",
+            "allies": [],
+            "enemies": [],
+            "seasons": ["Season 4 (BFB)","Season 4 (BFB)","Season 5 (TPOT)"]
+        },
+        "two": {
+            "name": "Two",
+            "image": "../../api/img_pack/two.webp",
+            "role": "Host",
+            "desc": "A jovial, green Algebralien number who hosts TPOT.",
+            "allies": ["Gaty"],
+            "enemies": ["One"],
+            "seasons": [
+                "Season 4 (BFB)",
+                "Season 5 (TPOT)"
+            ]
+        },
+        "three": {
+            "name": "Three",
+            "image": "../../api/img_pack/three.webp",
+            "role": "Host",
+            "desc": "An red Algebralien number with a major role in TPOT’s story.",
+            "allies": [],
+            "enemies": [],
+            "seasons": [
+                "Season 4 (BFB)",
+                "Season 5 (TPOT)"
+            ]
+        },
+        "pricetag": {
+            "name": "Price Tag",
+            "image": "../../api/img_pack/pricetag.webp",
+            "role": "Contestant",
+            "desc": "A mischievous, upbeat  red price tag who shows emotion through emoticon faces.",
+            "allies": [],
+            "enemies": [],
+            "seasons": [
+                "Season 4 (BFB)",
+                "Season 5 (TPOT)"
+            ]
+        },
+        "winner": {
+            "name": "Winner",
+            "image": "../../api/img_pack/winner.webp",
+            "role": "Contestant",
+            "desc": "A cheerful, shy Kiwi-accented lump of periwinkle fluff who dislikes fame.",
+            "allies": ["Loser", "Price Tag"],
+            "enemies": [],
+            "seasons": [
+                "Season 4 (BFB)",
+                "Season 5 (TPOT)"
+            ]
+        },
+        "beachball": {
+            "name": "Beach Ball",
+            "image": "../../api/img_pack/beachball.webp",
+            "role": "Contestant",
+            "desc": "A  inflatable beach ball carried over from the BFDI Mini spin-off.",
+            "allies": [],
+            "enemies": [],
+            "seasons": [
+                "Season 6 (BFDIE)"
+            ]
+        },
+        "fern": {
+            "name": "Fern",
+            "image": "../../api/img_pack/fern.png",
+            "role": "Contestant",
+            "desc": "A skittish, absent-minded fern frond who holds no grudges.",
+            "allies": [],
+            "enemies": [],
+            "seasons": [
+                "Season 6 (BFDIE)"
+            ]
+        },
+        "hotdog": {
+            "name": "Hot Dog",
+            "image": "../../api/img_pack/hotdog.webp",
+            "role": "Contestant",
+            "desc": "An armless chili dog who competes in BFDIE.",
+            "allies": [],
+            "enemies": [],
+            "seasons": [
+                "Season 6 (BFDIE)"
+            ]
+        },
+        "jammy": {
+            "name": "Jammy",
+            "image": "../../api/img_pack/jammy.webp",
+            "role": "Contestant",
+            "desc": "A meek jar of peach jam who serves as Ruler’s reluctant henchwoman.",
+            "allies": [],
+            "enemies": [],
+            "seasons": [
+                "Season 6 (BFDIE)"
+            ]
+        },
+        "money": {
+            "name": "Money",
+            "image": "../../api/img_pack/money.webp",
+            "role": "Contestant",
+            "desc": "A money clip who is too nice for her own good, but has been undermind.",
+            "allies": [],
+            "enemies": [],
+            "seasons": [
+                "Season 6 (BFDIE)"
+            ]
+        },
+        "needy": {
+            "name": "Needy",
+            "image": "../../api/img_pack/needy.webp",
+            "role": "Contestant",
+            "desc": "An armless contestant who tends to sit out challenges and is only mildly annoyed when called Needle.",
+            "allies": [],
+            "enemies": [],
+            "seasons": [
+                "Season 6 (BFDIE)"
+            ]
+        },
+        "rose": {
+            "name": "Rose",
+            "image": "../../api/img_pack/rose.webp",
+            "role": "Contestant",
+            "desc": "A red rose who fears insects and is the first BFDI Mini contestant to compete in the main series.",
+            "allies": [],
+            "enemies": [],
+            "seasons": [
+                "Season 6 (BFDIE)"
+            ]
+        },
+        "ruler": {
+            "name": "Ruler",
+            "image": "../../api/img_pack/ruler.webp",
+            "role": "Contestant",
+            "desc": "A sadistic wooden ruler who bosses Jammy around like a henchwoman.",
+            "allies": [],
+            "enemies": [],
+            "seasons": [
+                "Season 6 (BFDIE)"
+            ]
+        },
+        "sidewalky": {
+            "name": "Sidewalky",
+            "image": "../../api/img_pack/sidewalk.png",
+            "role": "Contestant",
+            "desc": "A heavy slab of sidewalk who bullies the cast and threatens the Announcer.",
+            "allies": [],
+            "enemies": [
+                "Announcer"
+            ],
+            "seasons": [
+                "Season 6 (BFDIE)"
+            ]
+        },
+        "sticker": {
+            "name": "Sticker",
+            "image": "../../api/img_pack/sticker.webp",
+            "role": "Contestant",
+            "desc": "A square sticker and proud cheater.",
+            "allies": [],
+            "enemies": [],
+            "seasons": [
+                "Season 6 (BFDIE)"
+            ]
+        },
+        "toothpaste": {
+            "name": "Toothpaste",
+            "image": "../../api/img_pack/toothpaste.png",
+            "role": "Contestant",
+            "desc": "A grudge-prone tube of toothpaste who declares anyone who wrongs her an enemy.",
+            "allies": [],
+            "enemies": [],
+            "seasons": [
+                "Season 6 (BFDIE)"
+            ]
+        }
+    }
+}

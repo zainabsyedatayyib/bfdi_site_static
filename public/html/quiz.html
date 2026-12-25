@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="robots" content="index, follow">
+    <meta name="description" content="Play a quick, solo Battle for Dream Island character quiz.">
+    <title>BFDI Quiz - Solo Game</title>
+    <link rel="icon" href="https://preview.redd.it/what-do-you-guys-think-of-the-modernized-version-of-the-og-v0-orh6dxopfaie1.png?auto=webp&amp;s=bdbda55b1ee80bd6830214b4617cce696c63c1ef">
+    <link rel="stylesheet" href="../css/global.css">
+    <link rel="stylesheet" href="../css/quiz.css">
+</head>
+<body class="quiz-page">
+    <header class="quiz-header">
+        <a class="quiz-back" href="index.html#super-fun-stuff">← Fun stuff</a>
+     </header>
+
+    <main class="quiz-main">
+        <section class="quiz-card" aria-labelledby="quiz-title">
+            <img class="quiz-buddy quiz-buddy-sidewalky" src="../../api/img_pack/sidewalk.png" alt="" width="270" height="151">
+            <img class="quiz-buddy quiz-buddy-toothpaste" src="../../api/img_pack/toothpaste.png" alt="" width="397" height="351">
+            <img class="quiz-buddy quiz-buddy-fern" src="../../api/img_pack/fern.png" alt="" width="228" height="318">
+            <div class="quiz-start" id="quizStart">
+                <p class="quiz-eyebrow">READY, SET, THINK!</p>
+                <h1 id="quiz-title">How well do you know BFDI?</h1>
+                <p class="quiz-intro">10 tough questions from BFDI history and the contestants. Pick the right answer before time runs out!</p>
+                <div class="quiz-start-facts">
+                    <span>10 questions</span>
+                    <span>20 seconds each</span>
+                    <span>Solo best-score run</span>
+                </div>
+                <button class="quiz-primary" id="startQuiz" type="button">Start the quiz</button>
+            </div>
+
+            <div class="quiz-game" id="quizGame" hidden>
+                <div class="quiz-stats">
+                    <div class="quiz-progress-copy">
+                        <span id="questionCounter">QUESTION 1 / 10</span>
+                        <span id="scoreCounter">0 PTS</span>
+                    </div>
+                    <div class="quiz-progress-track" id="progressTrack" role="progressbar" aria-label="Quiz progress" aria-valuemin="0" aria-valuemax="10" aria-valuenow="0">
+                        <span id="progressBar"></span>
+                    </div>
+                </div>
+
+                <div class="quiz-question-area">
+                    <div class="quiz-timer" id="timer" aria-label="20 seconds remaining">
+                        <span id="timerValue" aria-hidden="true">20</span>
+                    </div>
+                    <p class="quiz-eyebrow" id="questionCategory">BFDI DEEP CUTS</p>
+                    <h1 id="questionText">-</h1>
+                </div>
+
+                <div class="quiz-answers" id="answerOptions" aria-label="Answer choices"></div>
+                <div class="quiz-feedback" id="quizFeedback" role="status" aria-live="polite" hidden></div>
+                <button class="quiz-primary quiz-next" id="nextQuestion" type="button" hidden>Next question</button>
+            </div>
+
+            <div class="quiz-results" id="quizResults" aria-live="polite" hidden>
+                <p class="quiz-eyebrow">THAT'S A WRAP!</p>
+                <h1 id="resultTitle">Nice playing!</h1>
+                <p class="quiz-result-score"><span id="finalScore">0</span><small>POINTS</small></p>
+                <p id="resultSummary"></p>
+                <div class="quiz-result-actions">
+                    <button class="quiz-primary" id="playAgain" type="button">Play again</button>
+                    <a class="quiz-home" href="index.html#super-fun-stuff">Back to fun stuff</a>
+                </div>
+            </div>
+        </section>
+
+        <p class="quiz-source">Show trivia builds on the <a href="index.html#about">homepage fun facts</a>; contestant details come from our <a href="../../api/characters.json">character data</a>.</p>
+    </main>
+
+    <script src="../js/quiz.js" defer></script>
+</body>
+</html>
