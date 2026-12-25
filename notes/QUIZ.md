@@ -6,14 +6,14 @@ anywhere.
 
 ## Files and responsibilities
 
-- [`../src/html/quiz.html`](../src/html/quiz.html) defines the start screen,
+- [`../public/html/quiz.html`](../public/html/quiz.html) defines the start screen,
   active-game area, results screen, progress indicator, answer container, and
   accessibility labels. It loads the shared global styles, quiz styles, and
   `quiz.js`.
-- [`../src/css/quiz.css`](../src/css/quiz.css) styles the quiz independently
+- [`../public/css/quiz.css`](../public/css/quiz.css) styles the quiz independently
   from the homepage. It controls the layouts, colors, responsive behavior,
   feedback states, and reduced-motion behavior.
-- [`../src/js/quiz.js`](../src/js/quiz.js) contains the question bank,
+- [`../public/js/quiz.js`](../public/js/quiz.js) contains the question bank,
   random selection, countdown, scoring, rendering, and screen transitions.
 
 The quiz page is linked from the homepage's “Like, Super-Fun Stuff!” section.

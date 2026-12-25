@@ -42,5 +42,5 @@ Areas identified for hands-on learning include GSAP, NeonDB, PostgreSQL, JSON AP
 ## Project documentation
 
 - [Scope of work](notes/sow.txt): Full project purpose, scope, architecture, design goals, deliverables, and planning.
-- Shared styles are in `src/css/global.css`; page-specific styles are in `src/css/`.
-- Page behavior is implemented in `src/js/`.
+- Shared styles are in `public/css/global.css`; page-specific styles are in `public/css/`.
+- Page behavior is implemented in `public/js/`.
