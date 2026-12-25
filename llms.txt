@@ -6,41 +6,28 @@ The site is unofficial and is not affiliated with the BFDI creators. The scope o
 
 ## Current site
 
-- [Home](src/html/index.html): Browse featured characters, search for characters or episodes, read randomized fun facts, and find the games and API.
-- [Character profiles](src/html/char-page.html): View a character profile using the `char` query parameter, for example `?char=firey`.
-- [Firey's Roulette](src/html/roulette.html): The only game identified as completed in the scope of work.
-- [Character API guide](src/html/api.html): Learn how to access the character data.
-- [Character data](api/characters.json): Static JSON data for BFDI characters.
-- [Not-found page](src/html/whoopsie.html): Shown when a requested character is unavailable.
+- [Home](public/html/index.html): Read a BFDI overview and random facts, browse featured characters, search character data, and find the games, API, and contact form.
+- [Character profiles](public/html/char-page.html): View a character profile selected with the `char` query parameter, such as `?char=firey`.
+- [Not-found page](public/html/whoopsie.html): Shown when a requested character is unavailable.
+- [Firey's Roulette](public/html/roulette.html): Play the roulette game.
+- [BFDI Quiz](public/html/quiz.html): Play a timed, single-player quiz with randomized questions and scoring.
+- [Odd One Out](public/html/odd1out.html): Find the different character in a group of images.
+- [Character API guide](public/html/api.html): Learn how to use and download the character data.
+- [Character data](api/characters.json): Static JSON data for BFDI characters and their image paths.
 
-## Project scope
+## Current implementation
 
-The scope of work calls for specialized character search using a reliable source (source to be confirmed), a custom character API, playful subtle animations, randomized fun facts, an episode link finder backed by official season playlist links, credits, an explicit fan-site statement, and an engaging contact button.
-
-Additional planned features include:
-
-- More games, potentially a platformer.
-- Quizzes testing knowledge of the show.
-- A character drawing tool that generates AI sound for a completed drawing.
-
-## Architecture and design goals
-
-- Build a frontend, backend, and APIs.
-- Use vanilla HTML, CSS, and JavaScript, with GSAP and JSON.
-- The scope names NeonDB (cloud) and PostgreSQL as database technologies.
-- Use AI during development and in production; production AI is intended to generate sound for user-created characters.
-- Use the Unique typeface by Rajesh Rajput and Inter, with Helvetica as a fallback.
-- Use a playful neobrutalist visual style.
-- The scope identifies advertising as a possible monetization method.
-
-## Deliverables and planning
-
-The intended deliverable is an entertaining unofficial BFDI fan website with a frontend, backend, and APIs. The scope estimates a 2–3 month timeline and calls for weekly progress updates on Thursdays.
-
-Areas identified for hands-on learning include GSAP, NeonDB, PostgreSQL, JSON APIs, AI integration, query parameters, JavaScript drawing functionality, and game physics.
+- The site is a static frontend built with HTML, CSS, and JavaScript.
+- Character information is stored in `api/characters.json`; the API guide links to the JSON for viewing or download.
+- The quiz score is kept for the current play session and is not saved between page loads.
+- The site includes BFDI background information, a random-fact feature, character search and profiles, game pages, credits, and a contact form.
 
 ## Project documentation
 
 - [Scope of work](notes/sow.txt): Full project purpose, scope, architecture, design goals, deliverables, and planning.
-- Shared styles are in `src/css/global.css`; page-specific styles are in `src/css/`.
-- Page behavior is implemented in `src/js/`.
+- Shared styles are in `public/css/global.css`; page-specific styles are in `public/css/`.
+- Page behavior is implemented in `public/js/`.
+
+## Future ideas
+
+- A dodge game.
