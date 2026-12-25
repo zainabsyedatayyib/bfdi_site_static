@@ -30,4 +30,4 @@ The site is unofficial and is not affiliated with the BFDI creators. The scope o
 
 ## Future ideas
 
-The broader project scope includes an episode link finder, more games, a character drawing tool with generated AI sound, and possible backend/database integrations. These are ideas, not descriptions of features currently available on the site.
+The broader project scope includes an episode link finder, a dodge game, more games, a character drawing tool with generated AI sound, and possible backend/database integrations. These are ideas, not descriptions of features currently available on the site.
